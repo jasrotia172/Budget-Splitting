@@ -1,0 +1,521 @@
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard data
+Total billboard slots: 21719
+Billboard ID = B_index column
+Loaded user–billboard influence for 1580 users (Billboard ID = B_index)
+
+===== HDH ALLOCATION START =====
+Initial Budget = 2000
+14571 | Influence = 131.345 | Cost = 586.634
+2965 | Influence = 0 | Cost = 0
+→ Allocated SEED 14571
+Remaining Budget = 1413.37
+63853 | Influence = 95.246 | Cost = 501.393
+2926 | Influence = 0.999952 | Cost = 1.18276
+→ Allocated BILLBOARD 2926
+Remaining Budget = 1412.18
+540 | Influence = 192.94 | Cost = 427.821
+2784 | Influence = 0 | Cost = 0
+→ Allocated SEED 540
+Remaining Budget = 984.362
+80907 | Influence = 37.254 | Cost = 299.475
+3005 | Influence = 0 | Cost = 0
+→ Allocated SEED 80907
+Remaining Budget = 684.888
+89812 | Influence = 42.596 | Cost = 220.069
+2780 | Influence = 0 | Cost = 0
+→ Allocated SEED 89812
+Remaining Budget = 464.819
+115385 | Influence = 26.8 | Cost = 209.373
+2667 | Influence = 0 | Cost = 0
+→ Allocated SEED 115385
+Remaining Budget = 255.446
+124795 | Influence = 29.217 | Cost = 200.946
+2984 | Influence = 0 | Cost = 0
+→ Allocated SEED 124795
+Remaining Budget = 54.4995
+114116 | Influence = 27.852 | Cost = 183.769
+2767 | Influence = 1.9999 | Cost = 2.70377
+→ Allocated BILLBOARD 2767
+Remaining Budget = 51.7958
+31900 | Influence = 29.092 | Cost = 176.314
+2991 | Influence = 0 | Cost = 0
+Remaining Budget = 51.7958
+35734 | Influence = 51.486 | Cost = 170.156
+2928 | Influence = 0.999952 | Cost = 1.43607
+→ Allocated BILLBOARD 2928
+Remaining Budget = 50.3597
+168035 | Influence = 11.422 | Cost = 132.884
+2826 | Influence = 0 | Cost = 0
+Remaining Budget = 50.3597
+7759 | Influence = 21.851 | Cost = 132.884
+2936 | Influence = 0 | Cost = 0
+Remaining Budget = 50.3597
+87048 | Influence = 21.62 | Cost = 126.402
+2987 | Influence = 0 | Cost = 0
+Remaining Budget = 50.3597
+26555 | Influence = 15.544 | Cost = 121.54
+2593 | Influence = 0 | Cost = 0
+Remaining Budget = 50.3597
+63577 | Influence = 15.39 | Cost = 119.92
+2845 | Influence = 0 | Cost = 0
+Remaining Budget = 50.3597
+5975 | Influence = 48.75 | Cost = 118.623
+2754 | Influence = 0 | Cost = 0
+Remaining Budget = 50.3597
+8524 | Influence = 93.105 | Cost = 110.196
+2774 | Influence = 0 | Cost = 0
+Remaining Budget = 50.3597
+178 | Influence = 58.588 | Cost = 108.9
+2974 | Influence = 0 | Cost = 0
+Remaining Budget = 50.3597
+73399 | Influence = 26.627 | Cost = 106.955
+2683 | Influence = 0 | Cost = 0
+Remaining Budget = 50.3597
+61020 | Influence = 34.297 | Cost = 106.631
+2821 | Influence = 0 | Cost = 0
+Remaining Budget = 50.3597
+854 | Influence = 49.728 | Cost = 105.983
+2716 | Influence = 0.999952 | Cost = 1.13179
+→ Allocated BILLBOARD 2716
+Remaining Budget = 49.2279
+6158 | Influence = 28.51 | Cost = 105.011
+2986 | Influence = 0.999952 | Cost = 1.50759
+→ Allocated BILLBOARD 2986
+Remaining Budget = 47.7203
+8357 | Influence = 13.882 | Cost = 103.714
+2884 | Influence = 0.999952 | Cost = 1.29132
+→ Allocated BILLBOARD 2884
+Remaining Budget = 46.429
+331752 | Influence = 11.535 | Cost = 103.39
+2967 | Influence = 0 | Cost = 0
+Remaining Budget = 46.429
+39009 | Influence = 9.007 | Cost = 99.1767
+2998 | Influence = 0 | Cost = 0
+Remaining Budget = 46.429
+47019 | Influence = 21.869 | Cost = 98.5285
+2690 | Influence = 0 | Cost = 0
+Remaining Budget = 46.429
+35645 | Influence = 66.821 | Cost = 97.2321
+2727 | Influence = 0 | Cost = 0
+Remaining Budget = 46.429
+157520 | Influence = 14.727 | Cost = 90.75
+2746 | Influence = 0 | Cost = 0
+Remaining Budget = 46.429
+63482 | Influence = 21.193 | Cost = 86.8607
+2921 | Influence = 0 | Cost = 0
+Remaining Budget = 46.429
+266654 | Influence = 14.648 | Cost = 85.5642
+2988 | Influence = 0 | Cost = 0
+Remaining Budget = 46.429
+64450 | Influence = 16.56 | Cost = 82.6473
+2964 | Influence = 0 | Cost = 0
+Remaining Budget = 46.429
+5009 | Influence = 82.303 | Cost = 82.6473
+2760 | Influence = 0 | Cost = 0
+Remaining Budget = 46.429
+25062 | Influence = 14.483 | Cost = 82.6473
+15983 | Influence = 0.288158 | Cost = 0.366594
+→ Allocated BILLBOARD 15983
+Remaining Budget = 46.0624
+7570 | Influence = 27.295 | Cost = 81.9991
+2723 | Influence = 0 | Cost = 0
+Remaining Budget = 46.0624
+346075 | Influence = 7.209 | Cost = 81.0267
+2591 | Influence = 0 | Cost = 0
+Remaining Budget = 46.0624
+91723 | Influence = 12.275 | Cost = 79.0821
+2990 | Influence = 0 | Cost = 0
+Remaining Budget = 46.0624
+52916 | Influence = 15.221 | Cost = 78.4339
+2711 | Influence = 0 | Cost = 0
+Remaining Budget = 46.0624
+61291 | Influence = 31.144 | Cost = 77.7857
+2959 | Influence = 0 | Cost = 0
+Remaining Budget = 46.0624
+3859 | Influence = 82.864 | Cost = 76.4892
+2811 | Influence = 0 | Cost = 0
+Remaining Budget = 46.0624
+67924 | Influence = 19.186 | Cost = 75.841
+2604 | Influence = 0.999952 | Cost = 1.27179
+→ Allocated BILLBOARD 2604
+Remaining Budget = 44.7906
+254458 | Influence = 10.255 | Cost = 74.8687
+2695 | Influence = 0 | Cost = 0
+Remaining Budget = 44.7906
+116313 | Influence = 13.166 | Cost = 74.8687
+2685 | Influence = 0 | Cost = 0
+Remaining Budget = 44.7906
+78559 | Influence = 18.323 | Cost = 73.8964
+2994 | Influence = 0 | Cost = 0
+Remaining Budget = 44.7906
+367939 | Influence = 8.069 | Cost = 72.6
+957 | Influence = 0 | Cost = 0
+Remaining Budget = 44.7906
+281355 | Influence = 9.097 | Cost = 71.9517
+2849 | Influence = 0 | Cost = 0
+Remaining Budget = 44.7906
+91418 | Influence = 11.193 | Cost = 68.0625
+2871 | Influence = 0 | Cost = 0
+Remaining Budget = 44.7906
+14774 | Influence = 24.873 | Cost = 68.0625
+2948 | Influence = 0 | Cost = 0
+Remaining Budget = 44.7906
+85140 | Influence = 17.815 | Cost = 67.0901
+2962 | Influence = 0 | Cost = 0
+Remaining Budget = 44.7906
+170693 | Influence = 9.789 | Cost = 66.4419
+2607 | Influence = 0 | Cost = 0
+Remaining Budget = 44.7906
+62133 | Influence = 29.311 | Cost = 64.8214
+2971 | Influence = 0.999952 | Cost = 1.28201
+→ Allocated BILLBOARD 2971
+Remaining Budget = 43.5086
+138371 | Influence = 7.614 | Cost = 64.8214
+2773 | Influence = 0 | Cost = 0
+Remaining Budget = 43.5086
+10572 | Influence = 41.508 | Cost = 64.1732
+2980 | Influence = 0 | Cost = 0
+Remaining Budget = 43.5086
+47923 | Influence = 57.492 | Cost = 63.525
+2827 | Influence = 0 | Cost = 0
+Remaining Budget = 43.5086
+32740 | Influence = 31.62 | Cost = 61.5803
+2674 | Influence = 0.999952 | Cost = 1.31502
+→ Allocated BILLBOARD 2674
+Remaining Budget = 42.1936
+133398 | Influence = 12.277 | Cost = 59.9598
+2848 | Influence = 0 | Cost = 0
+Remaining Budget = 42.1936
+483 | Influence = 62.215 | Cost = 59.6357
+2779 | Influence = 0 | Cost = 0
+Remaining Budget = 42.1936
+78604 | Influence = 12.873 | Cost = 59.6357
+2739 | Influence = 0 | Cost = 0
+Remaining Budget = 42.1936
+143523 | Influence = 7.96 | Cost = 58.3393
+2756 | Influence = 0 | Cost = 0
+Remaining Budget = 42.1936
+114180 | Influence = 12.89 | Cost = 58.3393
+2973 | Influence = 0 | Cost = 0
+Remaining Budget = 42.1936
+30691 | Influence = 16.718 | Cost = 58.3393
+2933 | Influence = 0.999952 | Cost = 1.23305
+→ Allocated BILLBOARD 2933
+Remaining Budget = 40.9606
+54766 | Influence = 18.909 | Cost = 56.7187
+2909 | Influence = 0 | Cost = 0
+Remaining Budget = 40.9606
+535 | Influence = 37.249 | Cost = 55.4223
+2844 | Influence = 0 | Cost = 0
+Remaining Budget = 40.9606
+101954 | Influence = 9.133 | Cost = 54.45
+2788 | Influence = 0 | Cost = 0
+Remaining Budget = 40.9606
+210434 | Influence = 6.868 | Cost = 54.45
+2934 | Influence = 0 | Cost = 0
+Remaining Budget = 40.9606
+183588 | Influence = 5.506 | Cost = 53.4776
+2885 | Influence = 0 | Cost = 0
+Remaining Budget = 40.9606
+57826 | Influence = 13.25 | Cost = 52.8294
+2809 | Influence = 0 | Cost = 0
+Remaining Budget = 40.9606
+120323 | Influence = 7.973 | Cost = 52.5053
+2813 | Influence = 0 | Cost = 0
+Remaining Budget = 40.9606
+206309 | Influence = 5.88 | Cost = 52.1812
+3001 | Influence = 0 | Cost = 0
+Remaining Budget = 40.9606
+44009 | Influence = 7.414 | Cost = 51.8571
+2945 | Influence = 0 | Cost = 0
+Remaining Budget = 40.9606
+9888 | Influence = 43.241 | Cost = 51.533
+2860 | Influence = 0 | Cost = 0
+Remaining Budget = 40.9606
+39588 | Influence = 7.767 | Cost = 50.5607
+2816 | Influence = 0 | Cost = 0
+Remaining Budget = 40.9606
+59326 | Influence = 5.297 | Cost = 49.9125
+2851 | Influence = 0.999952 | Cost = 1.26701
+→ Allocated BILLBOARD 2851
+Remaining Budget = 39.6935
+5679 | Influence = 8.07 | Cost = 49.9125
+2720 | Influence = 0.999952 | Cost = 1.33267
+→ Allocated BILLBOARD 2720
+Remaining Budget = 38.3609
+26449 | Influence = 7.15 | Cost = 49.2643
+2676 | Influence = 0 | Cost = 0
+Remaining Budget = 38.3609
+4448 | Influence = 31.346 | Cost = 48.616
+2700 | Influence = 0.999952 | Cost = 1.33022
+→ Allocated BILLBOARD 2700
+Remaining Budget = 37.0307
+147492 | Influence = 8.083 | Cost = 48.616
+2993 | Influence = 0.999952 | Cost = 1.13915
+→ Allocated BILLBOARD 2993
+Remaining Budget = 35.8915
+114022 | Influence = 13.292 | Cost = 47.9678
+2947 | Influence = 0 | Cost = 0
+Remaining Budget = 35.8915
+27988 | Influence = 13.643 | Cost = 46.6714
+3002 | Influence = 0 | Cost = 0
+Remaining Budget = 35.8915
+154039 | Influence = 7.458 | Cost = 45.375
+2787 | Influence = 0 | Cost = 0
+Remaining Budget = 35.8915
+11802 | Influence = 36.946 | Cost = 45.375
+2651 | Influence = 0 | Cost = 0
+Remaining Budget = 35.8915
+285785 | Influence = 5.385 | Cost = 45.375
+2801 | Influence = 0 | Cost = 0
+Remaining Budget = 35.8915
+39105 | Influence = 8.728 | Cost = 45.375
+2766 | Influence = 0 | Cost = 0
+Remaining Budget = 35.8915
+597629 | Influence = 5.332 | Cost = 43.7544
+2693 | Influence = 0 | Cost = 0
+Remaining Budget = 35.8915
+191979 | Influence = 6.807 | Cost = 43.7544
+2805 | Influence = 0 | Cost = 0
+Remaining Budget = 35.8915
+34802 | Influence = 20.112 | Cost = 43.1062
+2627 | Influence = 0 | Cost = 0
+Remaining Budget = 35.8915
+195185 | Influence = 8.572 | Cost = 43.1062
+2818 | Influence = 0.999952 | Cost = 1.15235
+→ Allocated BILLBOARD 2818
+Remaining Budget = 34.7392
+34550 | Influence = 33.544 | Cost = 42.7821
+378 | Influence = 0.0219822 | Cost = 0.025961
+→ Allocated BILLBOARD 378
+Remaining Budget = 34.7132
+145618 | Influence = 6.265 | Cost = 42.7821
+225 | Influence = 0 | Cost = 0
+Remaining Budget = 34.7132
+49125 | Influence = 4.994 | Cost = 42.7821
+960 | Influence = 0 | Cost = 0
+Remaining Budget = 34.7132
+59440 | Influence = 17.832 | Cost = 42.1339
+2840 | Influence = 0 | Cost = 0
+Remaining Budget = 34.7132
+92565 | Influence = 8.889 | Cost = 42.1339
+2807 | Influence = 0 | Cost = 0
+Remaining Budget = 34.7132
+1711 | Influence = 18.686 | Cost = 41.4857
+899 | Influence = 0.0545733 | Cost = 0.0677779
+→ Allocated BILLBOARD 899
+Remaining Budget = 34.6454
+1366975 | Influence = 2.843 | Cost = 40.8375
+2985 | Influence = 0 | Cost = 0
+Remaining Budget = 34.6454
+74887 | Influence = 16.684 | Cost = 40.8375
+2918 | Influence = 0.999952 | Cost = 1.45157
+→ Allocated BILLBOARD 2918
+Remaining Budget = 33.1938
+49603 | Influence = 45.084 | Cost = 40.8375
+2857 | Influence = 0 | Cost = 0
+Remaining Budget = 33.1938
+63574 | Influence = 16.653 | Cost = 40.1893
+976 | Influence = 0 | Cost = 0
+Remaining Budget = 33.1938
+63151 | Influence = 10.177 | Cost = 39.8652
+2738 | Influence = 0.999952 | Cost = 1.30427
+→ Allocated BILLBOARD 2738
+Remaining Budget = 31.8896
+31976 | Influence = 6.461 | Cost = 38.8928
+2897 | Influence = 0 | Cost = 0
+Remaining Budget = 31.8896
+87505 | Influence = 4.568 | Cost = 38.8928
+981 | Influence = 0 | Cost = 0
+Remaining Budget = 31.8896
+51692 | Influence = 12.077 | Cost = 38.8928
+15543 | Influence = 0.576317 | Cost = 0.788748
+→ Allocated BILLBOARD 15543
+Remaining Budget = 31.1008
+25679 | Influence = 26.712 | Cost = 38.8928
+552 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+46299 | Influence = 5.669 | Cost = 38.8928
+2724 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+39485 | Influence = 13.962 | Cost = 38.8928
+2873 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+21531 | Influence = 45.128 | Cost = 37.5964
+2737 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+21665 | Influence = 38.788 | Cost = 37.2723
+2620 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+63057 | Influence = 12.479 | Cost = 36.6241
+474 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+37488 | Influence = 14.325 | Cost = 36.3
+2619 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+151602 | Influence = 5.465 | Cost = 36.3
+2603 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+27354 | Influence = 10.358 | Cost = 36.3
+2642 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+190711 | Influence = 6.125 | Cost = 36.3
+1511 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+17855 | Influence = 12.913 | Cost = 36.3
+2686 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+256 | Influence = 6.781 | Cost = 36.3
+2687 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+62994 | Influence = 10.558 | Cost = 35.6518
+1048 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+1023520 | Influence = 4.753 | Cost = 35.6518
+2983 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+241294 | Influence = 4.608 | Cost = 35.6518
+2922 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+64799 | Influence = 8.498 | Cost = 35.0036
+2893 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+290289 | Influence = 4.763 | Cost = 35.0036
+2608 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+22388 | Influence = 4.96 | Cost = 34.3553
+2654 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+25085 | Influence = 28.157 | Cost = 34.3553
+2822 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+80650 | Influence = 6.18 | Cost = 34.0312
+15987 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+152958 | Influence = 4.681 | Cost = 34.0312
+2757 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+44005 | Influence = 8.135 | Cost = 33.7071
+746 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+59374 | Influence = 4.053 | Cost = 33.7071
+2713 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+75006 | Influence = 12.656 | Cost = 33.0589
+2796 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+38724 | Influence = 7.113 | Cost = 33.0589
+2717 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+195736 | Influence = 4.778 | Cost = 33.0589
+2725 | Influence = 0 | Cost = 0
+Remaining Budget = 31.1008
+70337 | Influence = 5.13 | Cost = 32.4107
+2764 | Influence = 0.999952 | Cost = 1.53462
+→ Allocated BILLBOARD 2764
+Remaining Budget = 29.5662
+7552 | Influence = 5.999 | Cost = 32.4107
+2618 | Influence = 0 | Cost = 0
+Remaining Budget = 29.5662
+6504 | Influence = 7.043 | Cost = 32.4107
+2930 | Influence = 0 | Cost = 0
+Remaining Budget = 29.5662
+70606 | Influence = 5.455 | Cost = 32.4107
+818 | Influence = 0 | Cost = 0
+Remaining Budget = 29.5662
+65850 | Influence = 17.159 | Cost = 32.0866
+729 | Influence = 0.0205964 | Cost = 0.027271
+→ Allocated BILLBOARD 729
+Remaining Budget = 29.5389
+993723 | Influence = 4.621 | Cost = 32.0866
+1288 | Influence = 0 | Cost = 0
+Remaining Budget = 29.5389
+37017 | Influence = 14.93 | Cost = 31.7625
+15982 | Influence = 0.576317 | Cost = 0.746797
+→ Allocated BILLBOARD 15982
+Remaining Budget = 28.7921
+15529 | Influence = 5.882 | Cost = 31.7625
+2802 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7921
+61894 | Influence = 4.855 | Cost = 31.1143
+2995 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7921
+79376 | Influence = 11.861 | Cost = 31.1143
+2975 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7921
+91307 | Influence = 10.773 | Cost = 31.1143
+2696 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7921
+43357 | Influence = 27.626 | Cost = 31.1143
+2763 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7921
+42750 | Influence = 5.304 | Cost = 31.1143
+1082 | Influence = 0.0311574 | Cost = 0.0381362
+→ Allocated BILLBOARD 1082
+Remaining Budget = 28.754
+139903 | Influence = 3.186 | Cost = 31.1143
+2875 | Influence = 0 | Cost = 0
+Remaining Budget = 28.754
+116653 | Influence = 6.133 | Cost = 30.7902
+2804 | Influence = 0 | Cost = 0
+Remaining Budget = 28.754
+13268 | Influence = 9.706 | Cost = 30.7902
+2842 | Influence = 0 | Cost = 0
+Remaining Budget = 28.754
+155995 | Influence = 8.344 | Cost = 30.1419
+2770 | Influence = 0 | Cost = 0
+Remaining Budget = 28.754
+27728 | Influence = 11.516 | Cost = 29.8178
+1340 | Influence = 0.0198796 | Cost = 0.0270942
+→ Allocated BILLBOARD 1340
+Remaining Budget = 28.7269
+101095 | Influence = 7.949 | Cost = 29.8178
+2684 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7269
+174816 | Influence = 4.321 | Cost = 29.4937
+2825 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7269
+37394 | Influence = 3.646 | Cost = 29.4937
+1391 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7269
+31299 | Influence = 34.059 | Cost = 29.4937
+2955 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7269
+310199 | Influence = 4.172 | Cost = 29.4937
+2637 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7269
+6190 | Influence = 20.549 | Cost = 29.1696
+15935 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7269
+268846 | Influence = 4.056 | Cost = 29.1696
+1598 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7269
+19 | Influence = 5.191 | Cost = 29.1696
+2949 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7269
+30240 | Influence = 7.46 | Cost = 29.1696
+2594 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7269
+94877 | Influence = 5.144 | Cost = 29.1696
+2979 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7269
+14249 | Influence = 11.677 | Cost = 29.1696
+1415 | Influence = 0 | Cost = 0
+Remaining Budget = 28.7269
+2079 | Influence = 10.298 | Cost = 28.5214
+2999 | Influence = 0 | Cost = 0
+→ Allocated SEED 2079
+Remaining Budget = 0.205492
+
+===== FINAL SUMMARY (Two-Phase Init) =====
+Number of Billboards allocated: 26
+Number of Seed nodes allocated: 7
+Influence from Billboards: 20.5881
+Influence from Seeds: 367.041
+Billboard cost: 26.9554
+Seed cost: 1972.84
+Total Influence = 387.629
+
+Total execution time: 19.2598 seconds

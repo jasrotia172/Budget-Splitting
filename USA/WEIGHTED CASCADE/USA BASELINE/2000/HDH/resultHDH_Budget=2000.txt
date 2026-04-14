@@ -1,0 +1,104 @@
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard data
+Total billboard slots: 21719
+Billboard ID = B_index column
+Loaded user–billboard influence for 1580 users (Billboard ID = B_index)
+
+===== HDH ALLOCATION START =====
+Initial Budget = 2000
+14571 | Influence = 375.508 | Cost = 1173.27
+2965 | Influence = 0 | Cost = 0
+→ Allocated SEED 14571
+Remaining Budget = 826.733
+63853 | Influence = 188.892 | Cost = 1002.79
+2926 | Influence = 0.999952 | Cost = 1.30951
+→ Allocated BILLBOARD 2926
+Remaining Budget = 825.423
+540 | Influence = 555.215 | Cost = 855.642
+2784 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2784
+Remaining Budget = 825.423
+80907 | Influence = 28.18 | Cost = 598.95
+3005 | Influence = 0 | Cost = 0
+→ Allocated SEED 80907
+Remaining Budget = 226.474
+89812 | Influence = 61.545 | Cost = 440.137
+2780 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2780
+Remaining Budget = 226.474
+115385 | Influence = 29.481 | Cost = 418.746
+2667 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2667
+Remaining Budget = 226.474
+124795 | Influence = 73.769 | Cost = 401.893
+2984 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2984
+Remaining Budget = 226.474
+114116 | Influence = 44.203 | Cost = 367.537
+2767 | Influence = 1.9999 | Cost = 2.56098
+→ Allocated BILLBOARD 2767
+Remaining Budget = 223.913
+31900 | Influence = 37.35 | Cost = 352.628
+2991 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2991
+Remaining Budget = 223.913
+35734 | Influence = 140.889 | Cost = 340.312
+2928 | Influence = 0.999952 | Cost = 1.39591
+→ Allocated BILLBOARD 2928
+Remaining Budget = 222.517
+168035 | Influence = 15.695 | Cost = 265.768
+2826 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2826
+Remaining Budget = 222.517
+7759 | Influence = 78.743 | Cost = 265.768
+2936 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2936
+Remaining Budget = 222.517
+87048 | Influence = 74.396 | Cost = 252.803
+2987 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2987
+Remaining Budget = 222.517
+26555 | Influence = 48.457 | Cost = 243.08
+2593 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2593
+Remaining Budget = 222.517
+63577 | Influence = 23.507 | Cost = 239.839
+2845 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2845
+Remaining Budget = 222.517
+5975 | Influence = 246.696 | Cost = 237.246
+2754 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2754
+Remaining Budget = 222.517
+8524 | Influence = 224.589 | Cost = 220.393
+2774 | Influence = 0 | Cost = 0
+→ Allocated SEED 8524
+Remaining Budget = 2.12396
+178 | Influence = 214.348 | Cost = 217.8
+2974 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2974
+Remaining Budget = 2.12396
+73399 | Influence = 54.232 | Cost = 213.911
+2683 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2683
+Remaining Budget = 2.12396
+61020 | Influence = 41.737 | Cost = 213.262
+2821 | Influence = 0 | Cost = 0
+→ Allocated BILLBOARD 2821
+Remaining Budget = 2.12396
+854 | Influence = 175.451 | Cost = 211.966
+2716 | Influence = 0.999952 | Cost = 1.22771
+→ Allocated BILLBOARD 2716
+Remaining Budget = 0.896249
+
+===== FINAL SUMMARY (Two-Phase Init) =====
+Number of Billboards allocated: 18
+Number of Seed nodes allocated: 3
+Influence from Billboards: 4.99976
+Influence from Seeds: 495.567
+Billboard cost: 6.49412
+Seed cost: 1992.61
+Total Influence = 500.567
+
+Total execution time: 8.07568 seconds

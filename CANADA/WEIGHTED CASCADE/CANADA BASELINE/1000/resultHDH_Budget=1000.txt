@@ -1,0 +1,680 @@
+Loaded social network (IC with dataset probabilities)
+|V| = 5000, |E| = 100000, Σdeg = 100000
+Loaded billboard data
+Total billboard slots: 21567
+Billboard ID = B_index column
+Loaded user–billboard influence for 4997 users (Billboard ID = B_index)
+
+===== HDH ALLOCATION START =====
+Initial Budget = 1000
+3683 | Influence = 30.988 | Cost = 8.2
+13306 | Influence = 3.01339 | Cost = 3.80232
+→ Allocated SEED 3683
+Remaining Budget = 991.8
+2099 | Influence = 30.768 | Cost = 8.2
+13514 | Influence = 14.5208 | Cost = 21.6627
+→ Allocated SEED 2099
+Remaining Budget = 983.6
+110 | Influence = 32.83 | Cost = 8
+13741 | Influence = 14.0833 | Cost = 16.857
+→ Allocated SEED 110
+Remaining Budget = 975.6
+694 | Influence = 30.311 | Cost = 7.8
+20584 | Influence = 1.83482 | Cost = 2.61087
+→ Allocated SEED 694
+Remaining Budget = 967.8
+2835 | Influence = 32.424 | Cost = 7.8
+21029 | Influence = 1.71131 | Cost = 2.68036
+→ Allocated SEED 2835
+Remaining Budget = 960
+2727 | Influence = 30.653 | Cost = 7.6
+13683 | Influence = 19.5 | Cost = 23.5279
+→ Allocated SEED 2727
+Remaining Budget = 952.4
+3136 | Influence = 29.012 | Cost = 7.6
+20940 | Influence = 8.61161 | Cost = 10.7099
+→ Allocated SEED 3136
+Remaining Budget = 944.8
+2208 | Influence = 30.073 | Cost = 7.6
+13394 | Influence = 4.25 | Cost = 6.52115
+→ Allocated SEED 2208
+Remaining Budget = 937.2
+4061 | Influence = 28.344 | Cost = 7.4
+20673 | Influence = 0.869048 | Cost = 1.10807
+→ Allocated SEED 4061
+Remaining Budget = 929.8
+2399 | Influence = 29.271 | Cost = 7.2
+13459 | Influence = 4.63542 | Cost = 5.86584
+→ Allocated SEED 2399
+Remaining Budget = 922.6
+3780 | Influence = 27.432 | Cost = 7.2
+20851 | Influence = 12.9375 | Cost = 13.575
+→ Allocated SEED 3780
+Remaining Budget = 915.4
+2383 | Influence = 29.356 | Cost = 7.2
+20762 | Influence = 10.3289 | Cost = 12.0929
+→ Allocated SEED 2383
+Remaining Budget = 908.2
+3155 | Influence = 28.332 | Cost = 7.2
+13572 | Influence = 11.933 | Cost = 13.8413
+→ Allocated SEED 3155
+Remaining Budget = 901
+1028 | Influence = 27.875 | Cost = 7.2
+13796 | Influence = 21.4435 | Cost = 24.3837
+→ Allocated SEED 1028
+Remaining Budget = 893.8
+4651 | Influence = 28.32 | Cost = 7.2
+20187 | Influence = 5.66667 | Cost = 7.31987
+→ Allocated SEED 4651
+Remaining Budget = 886.6
+1776 | Influence = 28.053 | Cost = 7.2
+13278 | Influence = 4.94048 | Cost = 6.35532
+→ Allocated SEED 1776
+Remaining Budget = 879.4
+4706 | Influence = 28.825 | Cost = 7.2
+13737 | Influence = 9.78274 | Cost = 12.7697
+→ Allocated SEED 4706
+Remaining Budget = 872.2
+2670 | Influence = 30.406 | Cost = 7.2
+15746 | Influence = 0.672619 | Cost = 0.808963
+→ Allocated SEED 2670
+Remaining Budget = 865
+1671 | Influence = 28.843 | Cost = 7.2
+20083 | Influence = 11.2292 | Cost = 17.6132
+→ Allocated SEED 1671
+Remaining Budget = 857.8
+1058 | Influence = 28.982 | Cost = 7.2
+13840 | Influence = 20.125 | Cost = 27.0339
+→ Allocated SEED 1058
+Remaining Budget = 850.6
+1709 | Influence = 28.094 | Cost = 7
+20668 | Influence = 3.625 | Cost = 4.54886
+→ Allocated SEED 1709
+Remaining Budget = 843.6
+2346 | Influence = 28.916 | Cost = 7
+20935 | Influence = 13.1473 | Cost = 17.631
+→ Allocated SEED 2346
+Remaining Budget = 836.6
+3111 | Influence = 29.552 | Cost = 7
+15835 | Influence = 3.28571 | Cost = 4.77356
+→ Allocated SEED 3111
+Remaining Budget = 829.6
+354 | Influence = 28.92 | Cost = 7
+17319 | Influence = 1.1756 | Cost = 1.72733
+→ Allocated SEED 354
+Remaining Budget = 822.6
+2028 | Influence = 30.092 | Cost = 7
+17215 | Influence = 1.07589 | Cost = 1.13148
+→ Allocated SEED 2028
+Remaining Budget = 815.6
+527 | Influence = 27.743 | Cost = 7
+20757 | Influence = 4.23214 | Cost = 5.4068
+→ Allocated SEED 527
+Remaining Budget = 808.6
+3528 | Influence = 27.985 | Cost = 7
+13302 | Influence = 0.982143 | Cost = 1.22982
+→ Allocated SEED 3528
+Remaining Budget = 801.6
+1369 | Influence = 27.936 | Cost = 7
+16280 | Influence = 0.869048 | Cost = 1.02298
+→ Allocated SEED 1369
+Remaining Budget = 794.6
+218 | Influence = 27.873 | Cost = 7
+16458 | Influence = 2.59821 | Cost = 3.53529
+→ Allocated SEED 218
+Remaining Budget = 787.6
+3157 | Influence = 28.419 | Cost = 7
+13456 | Influence = 5.0744 | Cost = 6.8869
+→ Allocated SEED 3157
+Remaining Budget = 780.6
+3112 | Influence = 28.096 | Cost = 7
+13894 | Influence = 6.07143 | Cost = 8.21959
+→ Allocated SEED 3112
+Remaining Budget = 773.6
+184 | Influence = 26.945 | Cost = 7
+20579 | Influence = 0.583333 | Cost = 0.755389
+→ Allocated SEED 184
+Remaining Budget = 766.6
+3659 | Influence = 26.501 | Cost = 7
+13439 | Influence = 2.75595 | Cost = 3.19106
+→ Allocated SEED 3659
+Remaining Budget = 759.6
+1970 | Influence = 29.167 | Cost = 7
+13626 | Influence = 8.19643 | Cost = 11.2051
+→ Allocated SEED 1970
+Remaining Budget = 752.6
+1835 | Influence = 27.811 | Cost = 6.8
+17111 | Influence = 0.675595 | Cost = 0.853192
+→ Allocated SEED 1835
+Remaining Budget = 745.8
+2453 | Influence = 27.33 | Cost = 6.8
+13554 | Influence = 18.7307 | Cost = 26.388
+→ Allocated SEED 2453
+Remaining Budget = 739
+3831 | Influence = 26.674 | Cost = 6.8
+13608 | Influence = 24.5417 | Cost = 28.5255
+→ Allocated SEED 3831
+Remaining Budget = 732.2
+479 | Influence = 26.431 | Cost = 6.8
+13366 | Influence = 1.27976 | Cost = 1.93455
+→ Allocated SEED 479
+Remaining Budget = 725.4
+3658 | Influence = 26.54 | Cost = 6.8
+17007 | Influence = 0.252976 | Cost = 0.362846
+→ Allocated SEED 3658
+Remaining Budget = 718.6
+4085 | Influence = 27.832 | Cost = 6.8
+20846 | Influence = 1.84821 | Cost = 2.40069
+→ Allocated SEED 4085
+Remaining Budget = 711.8
+1216 | Influence = 27.513 | Cost = 6.8
+16191 | Influence = 0.744048 | Cost = 0.987469
+→ Allocated SEED 1216
+Remaining Budget = 705
+86 | Influence = 26.545 | Cost = 6.8
+13390 | Influence = 0.266369 | Cost = 0.305716
+→ Allocated SEED 86
+Remaining Budget = 698.2
+3961 | Influence = 27.706 | Cost = 6.8
+17423 | Influence = 0.410714 | Cost = 0.576184
+→ Allocated SEED 3961
+Remaining Budget = 691.4
+3046 | Influence = 27.211 | Cost = 6.8
+16636 | Influence = 0.380952 | Cost = 0.532155
+→ Allocated SEED 3046
+Remaining Budget = 684.6
+2715 | Influence = 28.092 | Cost = 6.8
+16903 | Influence = 2.63839 | Cost = 4.04925
+→ Allocated SEED 2715
+Remaining Budget = 677.8
+3122 | Influence = 27.409 | Cost = 6.8
+16369 | Influence = 2.41518 | Cost = 3.49934
+→ Allocated SEED 3122
+Remaining Budget = 671
+3712 | Influence = 28.228 | Cost = 6.8
+15657 | Influence = 5.89286 | Cost = 7.88836
+→ Allocated SEED 3712
+Remaining Budget = 664.2
+138 | Influence = 27.969 | Cost = 6.8
+21024 | Influence = 2.25893 | Cost = 3.03135
+→ Allocated SEED 138
+Remaining Budget = 657.4
+2795 | Influence = 27.419 | Cost = 6.8
+13511 | Influence = 20.625 | Cost = 25.2824
+→ Allocated SEED 2795
+Remaining Budget = 650.6
+2999 | Influence = 28.07 | Cost = 6.8
+16102 | Influence = 0.455357 | Cost = 0.680473
+→ Allocated SEED 2999
+Remaining Budget = 643.8
+4166 | Influence = 27.353 | Cost = 6.8
+13570 | Influence = 6.77679 | Cost = 8.85022
+→ Allocated SEED 4166
+Remaining Budget = 637
+3232 | Influence = 26.574 | Cost = 6.8
+16013 | Influence = 1.36012 | Cost = 2.10987
+→ Allocated SEED 3232
+Remaining Budget = 630.2
+4712 | Influence = 26.861 | Cost = 6.8
+15924 | Influence = 0.275298 | Cost = 0.365395
+→ Allocated SEED 4712
+Remaining Budget = 623.4
+430 | Influence = 28.094 | Cost = 6.8
+16547 | Influence = 1.88839 | Cost = 2.28051
+→ Allocated SEED 430
+Remaining Budget = 616.6
+2634 | Influence = 27.245 | Cost = 6.8
+13720 | Influence = 17.619 | Cost = 19.3907
+→ Allocated SEED 2634
+Remaining Budget = 609.8
+176 | Influence = 27.941 | Cost = 6.8
+13496 | Influence = 11.2857 | Cost = 13.6378
+→ Allocated SEED 176
+Remaining Budget = 603
+19 | Influence = 28.131 | Cost = 6.8
+13814 | Influence = 12.9375 | Cost = 18.8039
+→ Allocated SEED 19
+Remaining Budget = 596.2
+1205 | Influence = 25.721 | Cost = 6.6
+13585 | Influence = 6.15179 | Cost = 6.8181
+→ Allocated SEED 1205
+Remaining Budget = 589.6
+4597 | Influence = 27.044 | Cost = 6.6
+13827 | Influence = 13.2039 | Cost = 17.9109
+→ Allocated SEED 4597
+Remaining Budget = 583
+2661 | Influence = 26.806 | Cost = 6.6
+13413 | Influence = 0.93006 | Cost = 0.987098
+→ Allocated SEED 2661
+Remaining Budget = 576.4
+274 | Influence = 26.552 | Cost = 6.6
+20715 | Influence = 3.77083 | Cost = 5.209
+→ Allocated SEED 274
+Remaining Budget = 569.8
+3838 | Influence = 26.42 | Cost = 6.6
+20626 | Influence = 8.15625 | Cost = 9.92885
+→ Allocated SEED 3838
+Remaining Budget = 563.2
+706 | Influence = 26.037 | Cost = 6.6
+13758 | Influence = 2.96875 | Cost = 3.76544
+→ Allocated SEED 706
+Remaining Budget = 556.6
+4274 | Influence = 25.429 | Cost = 6.6
+13260 | Influence = 0.407738 | Cost = 0.435638
+→ Allocated SEED 4274
+Remaining Budget = 550
+1112 | Influence = 26.752 | Cost = 6.6
+13348 | Influence = 4.89583 | Cost = 6.85024
+→ Allocated SEED 1112
+Remaining Budget = 543.4
+92 | Influence = 27.445 | Cost = 6.6
+13241 | Influence = 22.8214 | Cost = 28.3139
+→ Allocated SEED 92
+Remaining Budget = 536.8
+1674 | Influence = 26.589 | Cost = 6.6
+13474 | Influence = 0.90625 | Cost = 1.20381
+→ Allocated SEED 1674
+Remaining Budget = 530.2
+1391 | Influence = 26.393 | Cost = 6.6
+20537 | Influence = 12.5476 | Cost = 17.874
+→ Allocated SEED 1391
+Remaining Budget = 523.6
+3437 | Influence = 26.736 | Cost = 6.6
+20696 | Influence = 5.08333 | Cost = 6.64807
+→ Allocated SEED 3437
+Remaining Budget = 517
+2825 | Influence = 27.409 | Cost = 6.6
+20518 | Influence = 18.0312 | Cost = 22.1692
+→ Allocated SEED 2825
+Remaining Budget = 510.4
+3510 | Influence = 26.95 | Cost = 6.6
+13710 | Influence = 26.75 | Cost = 42.2163
+→ Allocated SEED 3510
+Remaining Budget = 503.8
+243 | Influence = 28.384 | Cost = 6.6
+13697 | Influence = 24.6875 | Cost = 28.7087
+→ Allocated SEED 243
+Remaining Budget = 497.2
+2475 | Influence = 25.634 | Cost = 6.6
+13651 | Influence = 21.4762 | Cost = 24.2179
+→ Allocated SEED 2475
+Remaining Budget = 490.6
+769 | Influence = 26.2 | Cost = 6.6
+13529 | Influence = 46.7798 | Cost = 52.3957
+→ Allocated SEED 769
+Remaining Budget = 484
+3384 | Influence = 26.747 | Cost = 6.6
+20804 | Influence = 6.25 | Cost = 7.15608
+→ Allocated SEED 3384
+Remaining Budget = 477.4
+4674 | Influence = 25.734 | Cost = 6.6
+20893 | Influence = 13.8631 | Cost = 20.5268
+→ Allocated SEED 4674
+Remaining Budget = 470.8
+93 | Influence = 26.66 | Cost = 6.6
+20785 | Influence = 5.04911 | Cost = 5.97131
+→ Allocated SEED 93
+Remaining Budget = 464.2
+103 | Influence = 26.724 | Cost = 6.6
+20874 | Influence = 8.93304 | Cost = 9.96904
+→ Allocated SEED 103
+Remaining Budget = 457.6
+3080 | Influence = 26.52 | Cost = 6.6
+20982 | Influence = 2.19643 | Cost = 3.06691
+→ Allocated SEED 3080
+Remaining Budget = 451
+1568 | Influence = 25.907 | Cost = 6.6
+20607 | Influence = 3.94345 | Cost = 4.55175
+→ Allocated SEED 1568
+Remaining Budget = 444.4
+3891 | Influence = 27.391 | Cost = 6.6
+13329 | Influence = 1.95833 | Cost = 2.6712
+→ Allocated SEED 3891
+Remaining Budget = 437.8
+3096 | Influence = 26.891 | Cost = 6.6
+20963 | Influence = 0.559524 | Cost = 0.73681
+→ Allocated SEED 3096
+Remaining Budget = 431.2
+2531 | Influence = 25.206 | Cost = 6.6
+15942 | Influence = 0.401786 | Cost = 0.501529
+→ Allocated SEED 2531
+Remaining Budget = 424.6
+3020 | Influence = 27.407 | Cost = 6.6
+16031 | Influence = 1.52976 | Cost = 2.22697
+→ Allocated SEED 3020
+Remaining Budget = 418
+4163 | Influence = 26.782 | Cost = 6.6
+13530 | Influence = 36.375 | Cost = 50.3924
+→ Allocated SEED 4163
+Remaining Budget = 411.4
+4409 | Influence = 26.451 | Cost = 6.6
+13563 | Influence = 19.5774 | Cost = 26.3412
+→ Allocated SEED 4409
+Remaining Budget = 404.8
+2461 | Influence = 28.135 | Cost = 6.6
+13871 | Influence = 20.6696 | Cost = 29.4449
+→ Allocated SEED 2461
+Remaining Budget = 398.2
+1588 | Influence = 26.787 | Cost = 6.6
+16476 | Influence = 2.90179 | Cost = 4.36246
+→ Allocated SEED 1588
+Remaining Budget = 391.6
+907 | Influence = 27.427 | Cost = 6.6
+13263 | Influence = 2.35714 | Cost = 3.36132
+→ Allocated SEED 907
+Remaining Budget = 385
+3380 | Influence = 25.792 | Cost = 6.4
+13901 | Influence = 9.40774 | Cost = 11.9371
+→ Allocated SEED 3380
+Remaining Budget = 378.6
+2215 | Influence = 25.766 | Cost = 6.4
+13673 | Influence = 20.2381 | Cost = 22.7102
+→ Allocated SEED 2215
+Remaining Budget = 372.2
+4242 | Influence = 27.653 | Cost = 6.4
+13640 | Influence = 12.2783 | Cost = 16.1639
+→ Allocated SEED 4242
+Remaining Budget = 365.8
+3852 | Influence = 26.24 | Cost = 6.4
+20807 | Influence = 9.79911 | Cost = 11.9155
+→ Allocated SEED 3852
+Remaining Budget = 359.4
+3561 | Influence = 25.514 | Cost = 6.4
+13414 | Influence = 0.681548 | Cost = 0.817739
+→ Allocated SEED 3561
+Remaining Budget = 353
+4587 | Influence = 26.841 | Cost = 6.4
+13654 | Influence = 7.625 | Cost = 9.16484
+→ Allocated SEED 4587
+Remaining Budget = 346.6
+2046 | Influence = 26.258 | Cost = 6.4
+20697 | Influence = 8.53125 | Cost = 10.8431
+→ Allocated SEED 2046
+Remaining Budget = 340.2
+2142 | Influence = 25.36 | Cost = 6.4
+20964 | Influence = 4.01786 | Cost = 5.2729
+→ Allocated SEED 2142
+Remaining Budget = 333.8
+2405 | Influence = 26.185 | Cost = 6.4
+13289 | Influence = 3.09821 | Cost = 3.71494
+→ Allocated SEED 2405
+Remaining Budget = 327.4
+3216 | Influence = 26.172 | Cost = 6.4
+20540 | Influence = 2.27679 | Cost = 2.91841
+→ Allocated SEED 3216
+Remaining Budget = 321
+2916 | Influence = 26.464 | Cost = 6.4
+20656 | Influence = 1.5 | Cost = 1.91139
+→ Allocated SEED 2916
+Remaining Budget = 314.6
+4512 | Influence = 25.961 | Cost = 6.4
+13487 | Influence = 9.41071 | Cost = 12.3314
+→ Allocated SEED 4512
+Remaining Budget = 308.2
+3327 | Influence = 26.273 | Cost = 6.4
+13727 | Influence = 21.247 | Cost = 29.5103
+→ Allocated SEED 3327
+Remaining Budget = 301.8
+1427 | Influence = 25.395 | Cost = 6.4
+20985 | Influence = 3.80208 | Cost = 5.32674
+→ Allocated SEED 1427
+Remaining Budget = 295.4
+4213 | Influence = 25.688 | Cost = 6.4
+21012 | Influence = 1.33036 | Cost = 1.98872
+→ Allocated SEED 4213
+Remaining Budget = 289
+3361 | Influence = 25.23 | Cost = 6.4
+20745 | Influence = 13.9732 | Cost = 19.0789
+→ Allocated SEED 3361
+Remaining Budget = 282.6
+3899 | Influence = 25.739 | Cost = 6.4
+15853 | Influence = 0.556548 | Cost = 0.755384
+→ Allocated SEED 3899
+Remaining Budget = 276.2
+4955 | Influence = 25.886 | Cost = 6.4
+13759 | Influence = 7.27232 | Cost = 10.132
+→ Allocated SEED 4955
+Remaining Budget = 269.8
+1422 | Influence = 25.778 | Cost = 6.4
+13330 | Influence = 1.97619 | Cost = 2.52028
+→ Allocated SEED 1422
+Remaining Budget = 263.4
+3997 | Influence = 26.337 | Cost = 6.4
+13427 | Influence = 0.139881 | Cost = 0.158267
+→ Allocated SEED 3997
+Remaining Budget = 257
+4718 | Influence = 25.807 | Cost = 6.4
+13242 | Influence = 16.7946 | Cost = 23.4487
+→ Allocated SEED 4718
+Remaining Budget = 250.6
+2476 | Influence = 24.772 | Cost = 6.4
+20567 | Influence = 3.66071 | Cost = 4.93557
+→ Allocated SEED 2476
+Remaining Budget = 244.2
+794 | Influence = 26.486 | Cost = 6.4
+13712 | Influence = 15.8095 | Cost = 19.2109
+→ Allocated SEED 794
+Remaining Budget = 237.8
+4461 | Influence = 26.396 | Cost = 6.4
+13848 | Influence = 14.125 | Cost = 16.4229
+→ Allocated SEED 4461
+Remaining Budget = 231.4
+1823 | Influence = 25.872 | Cost = 6.4
+16209 | Influence = 0.561012 | Cost = 0.755389
+→ Allocated SEED 1823
+Remaining Budget = 225
+3699 | Influence = 24.992 | Cost = 6.4
+16565 | Influence = 1.74702 | Cost = 2.61486
+→ Allocated SEED 3699
+Remaining Budget = 218.6
+1663 | Influence = 25.732 | Cost = 6.4
+16654 | Influence = 0.904762 | Cost = 0.995965
+→ Allocated SEED 1663
+Remaining Budget = 212.2
+1721 | Influence = 26.485 | Cost = 6.4
+15764 | Influence = 3.23661 | Cost = 4.12748
+→ Allocated SEED 1721
+Remaining Budget = 205.8
+2339 | Influence = 25.774 | Cost = 6.4
+20923 | Influence = 0.907738 | Cost = 1.19155
+→ Allocated SEED 2339
+Remaining Budget = 199.4
+592 | Influence = 26.677 | Cost = 6.4
+20608 | Influence = 7.90476 | Cost = 10.2862
+→ Allocated SEED 592
+Remaining Budget = 193
+3253 | Influence = 26.676 | Cost = 6.4
+15675 | Influence = 0.677083 | Cost = 0.722314
+→ Allocated SEED 3253
+Remaining Budget = 186.6
+396 | Influence = 27.373 | Cost = 6.4
+20786 | Influence = 1.72619 | Cost = 2.55525
+→ Allocated SEED 396
+Remaining Budget = 180.2
+3754 | Influence = 25.669 | Cost = 6.4
+20896 | Influence = 8.02083 | Cost = 9.49259
+→ Allocated SEED 3754
+Remaining Budget = 173.8
+2814 | Influence = 26.66 | Cost = 6.4
+13544 | Influence = 20.625 | Cost = 28.1858
+→ Allocated SEED 2814
+Remaining Budget = 167.4
+4662 | Influence = 26.519 | Cost = 6.4
+13698 | Influence = 4.25595 | Cost = 5.94827
+→ Allocated SEED 4662
+Remaining Budget = 161
+4217 | Influence = 25.171 | Cost = 6.4
+13774 | Influence = 8.47619 | Cost = 10.9393
+→ Allocated SEED 4217
+Remaining Budget = 154.6
+1613 | Influence = 24.328 | Cost = 6.2
+16120 | Influence = 0.986607 | Cost = 1.32815
+→ Allocated SEED 1613
+Remaining Budget = 148.4
+3811 | Influence = 25.707 | Cost = 6.2
+13475 | Influence = 1.03571 | Cost = 1.41024
+→ Allocated SEED 3811
+Remaining Budget = 142.2
+1098 | Influence = 26.023 | Cost = 6.2
+13884 | Influence = 22.7976 | Cost = 24.5116
+→ Allocated SEED 1098
+Remaining Budget = 136
+8 | Influence = 26.04 | Cost = 6.2
+13377 | Influence = 0.883929 | Cost = 1.03534
+→ Allocated SEED 8
+Remaining Budget = 129.8
+232 | Influence = 25.863 | Cost = 6.2
+20629 | Influence = 0.6875 | Cost = 1.01179
+→ Allocated SEED 232
+Remaining Budget = 123.6
+4827 | Influence = 26.386 | Cost = 6.2
+20519 | Influence = 8.89286 | Cost = 13.5783
+→ Allocated SEED 4827
+Remaining Budget = 117.4
+4439 | Influence = 25.24 | Cost = 6.2
+13351 | Influence = 5.16667 | Cost = 6.92981
+→ Allocated SEED 4439
+Remaining Budget = 111.2
+1336 | Influence = 25.252 | Cost = 6.2
+13501 | Influence = 5.18601 | Cost = 6.12064
+→ Allocated SEED 1336
+Remaining Budget = 105
+489 | Influence = 25.455 | Cost = 6.2
+20875 | Influence = 5.17262 | Cost = 6.67327
+→ Allocated SEED 489
+Remaining Budget = 98.8
+3022 | Influence = 25.845 | Cost = 6.2
+13446 | Influence = 2.57143 | Cost = 3.48588
+→ Allocated SEED 3022
+Remaining Budget = 92.6
+3313 | Influence = 26.035 | Cost = 6.2
+16387 | Influence = 0.998512 | Cost = 1.06092
+→ Allocated SEED 3313
+Remaining Budget = 86.4
+4615 | Influence = 25.576 | Cost = 6.2
+20718 | Influence = 0.553571 | Cost = 0.815848
+→ Allocated SEED 4615
+Remaining Budget = 80.2
+2734 | Influence = 25.37 | Cost = 6.2
+20834 | Influence = 10.1071 | Cost = 12.4035
+→ Allocated SEED 2734
+Remaining Budget = 74
+2397 | Influence = 26.201 | Cost = 6.2
+13830 | Influence = 30.4464 | Cost = 41.5629
+→ Allocated SEED 2397
+Remaining Budget = 67.8
+3547 | Influence = 25.243 | Cost = 6.2
+16298 | Influence = 0.910714 | Cost = 1.19722
+→ Allocated SEED 3547
+Remaining Budget = 61.6
+1761 | Influence = 25.254 | Cost = 6.2
+20664 | Influence = 2.4881 | Cost = 2.80079
+→ Allocated SEED 1761
+Remaining Budget = 55.4
+3940 | Influence = 25.569 | Cost = 6.2
+13702 | Influence = 17.7634 | Cost = 23.2059
+→ Allocated SEED 3940
+Remaining Budget = 49.2
+4030 | Influence = 25.207 | Cost = 6.2
+20932 | Influence = 7.07589 | Cost = 9.25557
+→ Allocated SEED 4030
+Remaining Budget = 43
+3543 | Influence = 26.39 | Cost = 6.2
+20881 | Influence = 13.0804 | Cost = 18.4911
+→ Allocated SEED 3543
+Remaining Budget = 36.8
+3259 | Influence = 25.332 | Cost = 6.2
+20754 | Influence = 7.97619 | Cost = 11.7344
+→ Allocated SEED 3259
+Remaining Budget = 30.6
+358 | Influence = 25.193 | Cost = 6.2
+20505 | Influence = 6.7619 | Cost = 8.91169
+→ Allocated SEED 358
+Remaining Budget = 24.4
+3770 | Influence = 25.403 | Cost = 6.2
+13568 | Influence = 7.80357 | Cost = 10.194
+→ Allocated SEED 3770
+Remaining Budget = 18.2
+3175 | Influence = 26.376 | Cost = 6.2
+13454 | Influence = 6.05952 | Cost = 6.34387
+→ Allocated SEED 3175
+Remaining Budget = 12
+3408 | Influence = 25.194 | Cost = 6.2
+20683 | Influence = 2.64286 | Cost = 3.25368
+→ Allocated SEED 3408
+Remaining Budget = 5.8
+4321 | Influence = 25.1 | Cost = 6.2
+13518 | Influence = 23.8631 | Cost = 33.4336
+Remaining Budget = 5.8
+947 | Influence = 24.939 | Cost = 6.2
+13508 | Influence = 4.25 | Cost = 6.78586
+Remaining Budget = 5.8
+346 | Influence = 25.673 | Cost = 6.2
+20931 | Influence = 12.8065 | Cost = 13.9088
+Remaining Budget = 5.8
+2295 | Influence = 26.303 | Cost = 6.2
+13243 | Influence = 12.0417 | Cost = 15.3455
+Remaining Budget = 5.8
+3955 | Influence = 25.386 | Cost = 6.2
+20665 | Influence = 1.98512 | Cost = 2.23349
+→ Allocated BILLBOARD 20665
+Remaining Budget = 3.56651
+2384 | Influence = 25.671 | Cost = 6.2
+20753 | Influence = 5.37946 | Cost = 7.40737
+Remaining Budget = 3.56651
+1446 | Influence = 25.091 | Cost = 6.2
+13872 | Influence = 24.4955 | Cost = 37.421
+Remaining Budget = 3.56651
+4112 | Influence = 24.755 | Cost = 6.2
+13877 | Influence = 17.2321 | Cost = 24.2856
+Remaining Budget = 3.56651
+2991 | Influence = 25.638 | Cost = 6.2
+13633 | Influence = 35.5595 | Cost = 39.4649
+Remaining Budget = 3.56651
+3302 | Influence = 25.002 | Cost = 6.2
+20772 | Influence = 12.0134 | Cost = 16.5134
+Remaining Budget = 3.56651
+376 | Influence = 26.557 | Cost = 6.2
+13299 | Influence = 1.04762 | Cost = 1.19761
+→ Allocated BILLBOARD 13299
+Remaining Budget = 2.3689
+4075 | Influence = 23.401 | Cost = 6.2
+20842 | Influence = 10.7857 | Cost = 14.0843
+Remaining Budget = 2.3689
+3896 | Influence = 25.806 | Cost = 6.2
+21020 | Influence = 1.02976 | Cost = 1.35662
+→ Allocated BILLBOARD 21020
+Remaining Budget = 1.01228
+2279 | Influence = 24.855 | Cost = 6.2
+20614 | Influence = 3.48214 | Cost = 3.99565
+Remaining Budget = 1.01228
+2369 | Influence = 25.773 | Cost = 6.2
+13228 | Influence = 17.8363 | Cost = 24.818
+Remaining Budget = 1.01228
+1632 | Influence = 24.931 | Cost = 6.2
+13249 | Influence = 1.2619 | Cost = 1.83925
+Remaining Budget = 1.01228
+1241 | Influence = 26.739 | Cost = 6.2
+13821 | Influence = 24.1071 | Cost = 32.2873
+Remaining Budget = 1.01228
+2302 | Influence = 25.221 | Cost = 6.2
+13387 | Influence = 2.45833 | Cost = 3.149
+Remaining Budget = 1.01228
+4466 | Influence = 23.987 | Cost = 6.2
+13337 | Influence = 3.69643 | Cost = 5.63914
+Remaining Budget = 1.01228
+4676 | Influence = 25.721 | Cost = 6.2
+20950 | Influence = 0.22619 | Cost = 0.294943
+→ Allocated BILLBOARD 20950
+Remaining Budget = 0.717334
+
+===== FINAL SUMMARY (Two-Phase Init) =====
+Number of Billboards allocated: 4
+Number of Seed nodes allocated: 149
+Influence from Billboards: 4.28869
+Influence from Seeds: 1242.49
+Billboard cost: 5.08267
+Seed cost: 994.2
+Total Influence = 1246.94
+
+Total execution time: 25.7967 seconds

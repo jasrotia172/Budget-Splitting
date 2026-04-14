@@ -1,0 +1,3297 @@
+Loaded social network (IC with dataset probabilities)
+|V| = 5000, |E| = 100000, Σdeg = 100000
+Loaded billboard data:
+  Total billboard slots: 21567
+  Billboard ID = B_index column
+Loaded user–billboard influence for 4997 users (Billboard ID = B_index)
+K_BB = 136
+K_SN = 258
+[Top-K] k_bb = 136, k_sn = 258, FINAL k = 136
+Final k = 136
+
+================ ITERATION 1 =================
+Remaining Budget = 1000
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 1947, ΔΦ = 1.92262, Marginal Gain = 1.0089, Cost = 1.90566
+Best Seed Candidate:
+  ID = 507, ΔΦ = 22.221, Marginal Gain = 4.62937, Cost = 4.8
+
+SELECTED → SEED 507
+Budget after iteration = 995.2
+
+================ ITERATION 2 =================
+Remaining Budget = 995.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16709, ΔΦ = 1.77976, Marginal Gain = 0.982248, Cost = 1.81193
+Best Seed Candidate:
+  ID = 4373, ΔΦ = 16.629, Marginal Gain = 4.15725, Cost = 4
+
+SELECTED → SEED 4373
+Budget after iteration = 991.2
+
+================ ITERATION 3 =================
+Remaining Budget = 991.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 4757, ΔΦ = 2.82143, Marginal Gain = 0.955488, Cost = 2.95287
+Best Seed Candidate:
+  ID = 1150, ΔΦ = 18.294, Marginal Gain = 3.81125, Cost = 4.8
+
+SELECTED → SEED 1150
+Budget after iteration = 986.4
+
+================ ITERATION 4 =================
+Remaining Budget = 986.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3671, ΔΦ = 3.1875, Marginal Gain = 0.966009, Cost = 3.29966
+Best Seed Candidate:
+  ID = 3650, ΔΦ = 9.255, Marginal Gain = 3.30536, Cost = 2.8
+
+SELECTED → SEED 3650
+Budget after iteration = 983.6
+
+================ ITERATION 5 =================
+Remaining Budget = 983.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19134, ΔΦ = 0.41369, Marginal Gain = 0.99513, Cost = 0.415715
+Best Seed Candidate:
+  ID = 1040, ΔΦ = 13.22, Marginal Gain = 3.305, Cost = 4
+
+SELECTED → SEED 1040
+Budget after iteration = 979.6
+
+================ ITERATION 6 =================
+Remaining Budget = 979.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 10592, ΔΦ = 19.4747, Marginal Gain = 0.996203, Cost = 19.5489
+Best Seed Candidate:
+  ID = 4594, ΔΦ = 16.813, Marginal Gain = 4.20325, Cost = 4
+
+SELECTED → SEED 4594
+Budget after iteration = 975.6
+
+================ ITERATION 7 =================
+Remaining Budget = 975.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 20588, ΔΦ = 3.63839, Marginal Gain = 0.96875, Cost = 3.75576
+Best Seed Candidate:
+  ID = 2325, ΔΦ = 10.332, Marginal Gain = 3.444, Cost = 3
+
+SELECTED → SEED 2325
+Budget after iteration = 972.6
+
+================ ITERATION 8 =================
+Remaining Budget = 972.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 18054, ΔΦ = 1.90476, Marginal Gain = 0.976898, Cost = 1.94981
+Best Seed Candidate:
+  ID = 411, ΔΦ = 7.12, Marginal Gain = 3.95556, Cost = 1.8
+
+SELECTED → SEED 411
+Budget after iteration = 970.8
+
+================ ITERATION 9 =================
+Remaining Budget = 970.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8716, ΔΦ = 25.4839, Marginal Gain = 0.995217, Cost = 25.6063
+Best Seed Candidate:
+  ID = 353, ΔΦ = 13.29, Marginal Gain = 3.90882, Cost = 3.4
+
+SELECTED → SEED 353
+Budget after iteration = 967.4
+
+================ ITERATION 10 =================
+Remaining Budget = 967.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 890, ΔΦ = 3.72321, Marginal Gain = 0.973852, Cost = 3.82318
+Best Seed Candidate:
+  ID = 53, ΔΦ = 8.857, Marginal Gain = 3.16321, Cost = 2.8
+
+SELECTED → SEED 53
+Budget after iteration = 964.6
+
+================ ITERATION 11 =================
+Remaining Budget = 964.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21428, ΔΦ = 3.75469, Marginal Gain = 0.985244, Cost = 3.81092
+Best Seed Candidate:
+  ID = 1971, ΔΦ = 10.992, Marginal Gain = 3.664, Cost = 3
+
+SELECTED → SEED 1971
+Budget after iteration = 961.6
+
+================ ITERATION 12 =================
+Remaining Budget = 961.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 13540, ΔΦ = 34.1435, Marginal Gain = 0.979944, Cost = 34.8423
+Best Seed Candidate:
+  ID = 463, ΔΦ = 7.438, Marginal Gain = 3.719, Cost = 2
+
+SELECTED → SEED 463
+Budget after iteration = 959.6
+
+================ ITERATION 13 =================
+Remaining Budget = 959.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21188, ΔΦ = 0.928571, Marginal Gain = 0.98516, Cost = 0.942559
+Best Seed Candidate:
+  ID = 2095, ΔΦ = 8.749, Marginal Gain = 2.91633, Cost = 3
+
+SELECTED → SEED 2095
+Budget after iteration = 956.6
+
+================ ITERATION 14 =================
+Remaining Budget = 956.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7127, ΔΦ = 1.83036, Marginal Gain = 0.961626, Cost = 1.9034
+Best Seed Candidate:
+  ID = 1429, ΔΦ = 16.577, Marginal Gain = 3.7675, Cost = 4.4
+
+SELECTED → SEED 1429
+Budget after iteration = 952.2
+
+================ ITERATION 15 =================
+Remaining Budget = 952.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 11384, ΔΦ = 27.2379, Marginal Gain = 0.952784, Cost = 28.5877
+Best Seed Candidate:
+  ID = 3744, ΔΦ = 11.309, Marginal Gain = 2.35604, Cost = 4.8
+
+SELECTED → SEED 3744
+Budget after iteration = 947.4
+
+================ ITERATION 16 =================
+Remaining Budget = 947.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14037, ΔΦ = 49.2188, Marginal Gain = 0.922727, Cost = 53.3406
+Best Seed Candidate:
+  ID = 4791, ΔΦ = 6.827, Marginal Gain = 3.10318, Cost = 2.2
+
+SELECTED → SEED 4791
+Budget after iteration = 945.2
+
+================ ITERATION 17 =================
+Remaining Budget = 945.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16657, ΔΦ = 1.77893, Marginal Gain = 0.987987, Cost = 1.80056
+Best Seed Candidate:
+  ID = 2571, ΔΦ = 12.038, Marginal Gain = 2.73591, Cost = 4.4
+
+SELECTED → SEED 2571
+Budget after iteration = 940.8
+
+================ ITERATION 18 =================
+Remaining Budget = 940.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 4774, ΔΦ = 0.77381, Marginal Gain = 1.00713, Cost = 0.768331
+Best Seed Candidate:
+  ID = 157, ΔΦ = 10.424, Marginal Gain = 3.47467, Cost = 3
+
+SELECTED → SEED 157
+Budget after iteration = 937.8
+
+================ ITERATION 19 =================
+Remaining Budget = 937.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2681, ΔΦ = 2.71429, Marginal Gain = 0.971644, Cost = 2.7935
+Best Seed Candidate:
+  ID = 123, ΔΦ = 10.531, Marginal Gain = 2.50738, Cost = 4.2
+
+SELECTED → SEED 123
+Budget after iteration = 933.6
+
+================ ITERATION 20 =================
+Remaining Budget = 933.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14981, ΔΦ = 7.82624, Marginal Gain = 0.985836, Cost = 7.93868
+Best Seed Candidate:
+  ID = 1226, ΔΦ = 13.621, Marginal Gain = 2.96109, Cost = 4.6
+
+SELECTED → SEED 1226
+Budget after iteration = 929
+
+================ ITERATION 21 =================
+Remaining Budget = 929
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 10869, ΔΦ = 50.5441, Marginal Gain = 0.977711, Cost = 51.6964
+Best Seed Candidate:
+  ID = 2380, ΔΦ = 8.074, Marginal Gain = 2.37471, Cost = 3.4
+
+SELECTED → SEED 2380
+Budget after iteration = 925.6
+
+================ ITERATION 22 =================
+Remaining Budget = 925.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 10873, ΔΦ = 11.5101, Marginal Gain = 1.01443, Cost = 11.3463
+Best Seed Candidate:
+  ID = 805, ΔΦ = 11.732, Marginal Gain = 2.933, Cost = 4
+
+SELECTED → SEED 805
+Budget after iteration = 921.6
+
+================ ITERATION 23 =================
+Remaining Budget = 921.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8483, ΔΦ = 3.94155, Marginal Gain = 0.957233, Cost = 4.11765
+Best Seed Candidate:
+  ID = 72, ΔΦ = 7.836, Marginal Gain = 2.79857, Cost = 2.8
+
+SELECTED → SEED 72
+Budget after iteration = 918.8
+
+================ ITERATION 24 =================
+Remaining Budget = 918.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 11901, ΔΦ = 4.62837, Marginal Gain = 0.957323, Cost = 4.8347
+Best Seed Candidate:
+  ID = 2067, ΔΦ = 8.953, Marginal Gain = 2.13167, Cost = 4.2
+
+SELECTED → SEED 2067
+Budget after iteration = 914.6
+
+================ ITERATION 25 =================
+Remaining Budget = 914.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17869, ΔΦ = 1.15774, Marginal Gain = 0.98406, Cost = 1.17649
+Best Seed Candidate:
+  ID = 1014, ΔΦ = 11.372, Marginal Gain = 3.15889, Cost = 3.6
+
+SELECTED → SEED 1014
+Budget after iteration = 911
+
+================ ITERATION 26 =================
+Remaining Budget = 911
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 4698, ΔΦ = 1.9375, Marginal Gain = 0.948441, Cost = 2.04283
+Best Seed Candidate:
+  ID = 76, ΔΦ = 9.949, Marginal Gain = 1.84241, Cost = 5.4
+
+SELECTED → SEED 76
+Budget after iteration = 905.6
+
+================ ITERATION 27 =================
+Remaining Budget = 905.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 12132, ΔΦ = 17.7255, Marginal Gain = 0.978304, Cost = 18.1186
+Best Seed Candidate:
+  ID = 3550, ΔΦ = 9.711, Marginal Gain = 2.6975, Cost = 3.6
+
+SELECTED → SEED 3550
+Budget after iteration = 902
+
+================ ITERATION 28 =================
+Remaining Budget = 902
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19005, ΔΦ = 0.366071, Marginal Gain = 1.00302, Cost = 0.36497
+Best Seed Candidate:
+  ID = 3336, ΔΦ = 7.721, Marginal Gain = 1.5442, Cost = 5
+
+SELECTED → SEED 3336
+Budget after iteration = 897
+
+================ ITERATION 29 =================
+Remaining Budget = 897
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7733, ΔΦ = 1.8524, Marginal Gain = 0.982329, Cost = 1.88572
+Best Seed Candidate:
+  ID = 2429, ΔΦ = 7.894, Marginal Gain = 2.63133, Cost = 3
+
+SELECTED → SEED 2429
+Budget after iteration = 894
+
+================ ITERATION 30 =================
+Remaining Budget = 894
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 9690, ΔΦ = 1.97781, Marginal Gain = 0.974988, Cost = 2.02854
+Best Seed Candidate:
+  ID = 4289, ΔΦ = 9.832, Marginal Gain = 2.458, Cost = 4
+
+SELECTED → SEED 4289
+Budget after iteration = 890
+
+================ ITERATION 31 =================
+Remaining Budget = 890
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17725, ΔΦ = 0.764881, Marginal Gain = 0.965635, Cost = 0.792101
+Best Seed Candidate:
+  ID = 3464, ΔΦ = 4.648, Marginal Gain = 2.905, Cost = 1.6
+
+SELECTED → SEED 3464
+Budget after iteration = 888.4
+
+================ ITERATION 32 =================
+Remaining Budget = 888.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14268, ΔΦ = 14.5228, Marginal Gain = 0.962448, Cost = 15.0895
+Best Seed Candidate:
+  ID = 2616, ΔΦ = 11.319, Marginal Gain = 2.97868, Cost = 3.8
+
+SELECTED → SEED 2616
+Budget after iteration = 884.6
+
+================ ITERATION 33 =================
+Remaining Budget = 884.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14981, ΔΦ = 7.82624, Marginal Gain = 0.985836, Cost = 7.93868
+Best Seed Candidate:
+  ID = 4489, ΔΦ = 6.828, Marginal Gain = 2.13375, Cost = 3.2
+
+SELECTED → SEED 4489
+Budget after iteration = 881.4
+
+================ ITERATION 34 =================
+Remaining Budget = 881.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 12519, ΔΦ = 20.0551, Marginal Gain = 0.986011, Cost = 20.3396
+Best Seed Candidate:
+  ID = 1111, ΔΦ = 8.846, Marginal Gain = 1.63815, Cost = 5.4
+
+SELECTED → SEED 1111
+Budget after iteration = 876
+
+================ ITERATION 35 =================
+Remaining Budget = 876
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 20293, ΔΦ = 10.9107, Marginal Gain = 0.974795, Cost = 11.1928
+Best Seed Candidate:
+  ID = 1489, ΔΦ = 8.474, Marginal Gain = 2.35389, Cost = 3.6
+
+SELECTED → SEED 1489
+Budget after iteration = 872.4
+
+================ ITERATION 36 =================
+Remaining Budget = 872.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19054, ΔΦ = 0.488509, Marginal Gain = 0.9923, Cost = 0.492299
+Best Seed Candidate:
+  ID = 741, ΔΦ = 8.053, Marginal Gain = 2.51656, Cost = 3.2
+
+SELECTED → SEED 741
+Budget after iteration = 869.2
+
+================ ITERATION 37 =================
+Remaining Budget = 869.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7499, ΔΦ = 1.10661, Marginal Gain = 0.978037, Cost = 1.13146
+Best Seed Candidate:
+  ID = 4680, ΔΦ = 9.177, Marginal Gain = 2.08568, Cost = 4.4
+
+SELECTED → SEED 4680
+Budget after iteration = 864.8
+
+================ ITERATION 38 =================
+Remaining Budget = 864.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7913, ΔΦ = 5.9114, Marginal Gain = 0.996339, Cost = 5.93312
+Best Seed Candidate:
+  ID = 2827, ΔΦ = 9.498, Marginal Gain = 2.06478, Cost = 4.6
+
+SELECTED → SEED 2827
+Budget after iteration = 860.2
+
+================ ITERATION 39 =================
+Remaining Budget = 860.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16447, ΔΦ = 2.96429, Marginal Gain = 0.987717, Cost = 3.00115
+Best Seed Candidate:
+  ID = 1797, ΔΦ = 11.801, Marginal Gain = 2.10732, Cost = 5.6
+
+SELECTED → SEED 1797
+Budget after iteration = 854.6
+
+================ ITERATION 40 =================
+Remaining Budget = 854.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3708, ΔΦ = 3.92088, Marginal Gain = 0.99634, Cost = 3.93528
+Best Seed Candidate:
+  ID = 4891, ΔΦ = 7.886, Marginal Gain = 1.51654, Cost = 5.2
+
+SELECTED → SEED 4891
+Budget after iteration = 849.4
+
+================ ITERATION 41 =================
+Remaining Budget = 849.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 5297, ΔΦ = 0.392857, Marginal Gain = 0.984403, Cost = 0.399082
+Best Seed Candidate:
+  ID = 2247, ΔΦ = 7.133, Marginal Gain = 1.69833, Cost = 4.2
+
+SELECTED → SEED 2247
+Budget after iteration = 845.2
+
+================ ITERATION 42 =================
+Remaining Budget = 845.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 848, ΔΦ = 1.66667, Marginal Gain = 0.961247, Cost = 1.73386
+Best Seed Candidate:
+  ID = 1912, ΔΦ = 11.193, Marginal Gain = 2.33187, Cost = 4.8
+
+SELECTED → SEED 1912
+Budget after iteration = 840.4
+
+================ ITERATION 43 =================
+Remaining Budget = 840.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2826, ΔΦ = 1.09069, Marginal Gain = 0.993382, Cost = 1.09795
+Best Seed Candidate:
+  ID = 2753, ΔΦ = 7.395, Marginal Gain = 1.479, Cost = 5
+
+SELECTED → SEED 2753
+Budget after iteration = 835.4
+
+================ ITERATION 44 =================
+Remaining Budget = 835.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16866, ΔΦ = 2.58762, Marginal Gain = 0.979096, Cost = 2.64287
+Best Seed Candidate:
+  ID = 112, ΔΦ = 7.335, Marginal Gain = 2.445, Cost = 3
+
+SELECTED → SEED 112
+Budget after iteration = 832.4
+
+================ ITERATION 45 =================
+Remaining Budget = 832.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 4964, ΔΦ = 12.8232, Marginal Gain = 0.983147, Cost = 13.043
+Best Seed Candidate:
+  ID = 3075, ΔΦ = 5.928, Marginal Gain = 1.8525, Cost = 3.2
+
+SELECTED → SEED 3075
+Budget after iteration = 829.2
+
+================ ITERATION 46 =================
+Remaining Budget = 829.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8364, ΔΦ = 7.68628, Marginal Gain = 0.995385, Cost = 7.72192
+Best Seed Candidate:
+  ID = 3083, ΔΦ = 6.8, Marginal Gain = 1.88889, Cost = 3.6
+
+SELECTED → SEED 3083
+Budget after iteration = 825.6
+
+================ ITERATION 47 =================
+Remaining Budget = 825.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 18517, ΔΦ = 1.41071, Marginal Gain = 0.979137, Cost = 1.44077
+Best Seed Candidate:
+  ID = 4255, ΔΦ = 8.216, Marginal Gain = 2.5675, Cost = 3.2
+
+SELECTED → SEED 4255
+Budget after iteration = 822.4
+
+================ ITERATION 48 =================
+Remaining Budget = 822.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3095, ΔΦ = 3.69147, Marginal Gain = 1.0201, Cost = 3.61873
+Best Seed Candidate:
+  ID = 3759, ΔΦ = 6.014, Marginal Gain = 1.30739, Cost = 4.6
+
+SELECTED → SEED 3759
+Budget after iteration = 817.8
+
+================ ITERATION 49 =================
+Remaining Budget = 817.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17893, ΔΦ = 0.50744, Marginal Gain = 0.99308, Cost = 0.510976
+Best Seed Candidate:
+  ID = 3085, ΔΦ = 7.823, Marginal Gain = 1.70065, Cost = 4.6
+
+SELECTED → SEED 3085
+Budget after iteration = 813.2
+
+================ ITERATION 50 =================
+Remaining Budget = 813.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14450, ΔΦ = 50.1531, Marginal Gain = 1.00314, Cost = 49.9962
+Best Seed Candidate:
+  ID = 2733, ΔΦ = 9.054, Marginal Gain = 2.15571, Cost = 4.2
+
+SELECTED → SEED 2733
+Budget after iteration = 809
+
+================ ITERATION 51 =================
+Remaining Budget = 809
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8188, ΔΦ = 10.0976, Marginal Gain = 0.979589, Cost = 10.308
+Best Seed Candidate:
+  ID = 2592, ΔΦ = 9.513, Marginal Gain = 1.69875, Cost = 5.6
+
+SELECTED → SEED 2592
+Budget after iteration = 803.4
+
+================ ITERATION 52 =================
+Remaining Budget = 803.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 13063, ΔΦ = 19.3231, Marginal Gain = 0.994338, Cost = 19.4331
+Best Seed Candidate:
+  ID = 993, ΔΦ = 2.902, Marginal Gain = 1.11615, Cost = 2.6
+
+SELECTED → SEED 993
+Budget after iteration = 800.8
+
+================ ITERATION 53 =================
+Remaining Budget = 800.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17468, ΔΦ = 1.70461, Marginal Gain = 0.988777, Cost = 1.72396
+Best Seed Candidate:
+  ID = 1720, ΔΦ = 8.83, Marginal Gain = 2.2075, Cost = 4
+
+SELECTED → SEED 1720
+Budget after iteration = 796.8
+
+================ ITERATION 54 =================
+Remaining Budget = 796.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 12432, ΔΦ = 7.32333, Marginal Gain = 1.00802, Cost = 7.26508
+Best Seed Candidate:
+  ID = 2869, ΔΦ = 5.473, Marginal Gain = 1.3031, Cost = 4.2
+
+SELECTED → SEED 2869
+Budget after iteration = 792.6
+
+================ ITERATION 55 =================
+Remaining Budget = 792.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14582, ΔΦ = 7.44671, Marginal Gain = 0.970825, Cost = 7.67049
+Best Seed Candidate:
+  ID = 2088, ΔΦ = 5.753, Marginal Gain = 1.79781, Cost = 3.2
+
+SELECTED → SEED 2088
+Budget after iteration = 789.4
+
+================ ITERATION 56 =================
+Remaining Budget = 789.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8271, ΔΦ = 1.03084, Marginal Gain = 0.976612, Cost = 1.05552
+Best Seed Candidate:
+  ID = 1919, ΔΦ = 5.732, Marginal Gain = 3.5825, Cost = 1.6
+
+SELECTED → SEED 1919
+Budget after iteration = 787.8
+
+================ ITERATION 57 =================
+Remaining Budget = 787.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21365, ΔΦ = 0.767614, Marginal Gain = 1.0242, Cost = 0.749477
+Best Seed Candidate:
+  ID = 4208, ΔΦ = 7.848, Marginal Gain = 1.86857, Cost = 4.2
+
+SELECTED → SEED 4208
+Budget after iteration = 783.6
+
+================ ITERATION 58 =================
+Remaining Budget = 783.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14434, ΔΦ = 9.05969, Marginal Gain = 0.973588, Cost = 9.30547
+Best Seed Candidate:
+  ID = 2058, ΔΦ = 4.956, Marginal Gain = 1.37667, Cost = 3.6
+
+SELECTED → SEED 2058
+Budget after iteration = 780
+
+================ ITERATION 59 =================
+Remaining Budget = 780
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 18994, ΔΦ = 0.146081, Marginal Gain = 0.973508, Cost = 0.150057
+Best Seed Candidate:
+  ID = 1405, ΔΦ = 9.31, Marginal Gain = 2.02391, Cost = 4.6
+
+SELECTED → SEED 1405
+Budget after iteration = 775.4
+
+================ ITERATION 60 =================
+Remaining Budget = 775.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3994, ΔΦ = 2.39364, Marginal Gain = 0.983128, Cost = 2.43472
+Best Seed Candidate:
+  ID = 631, ΔΦ = 4.109, Marginal Gain = 1.02725, Cost = 4
+
+SELECTED → SEED 631
+Budget after iteration = 771.4
+
+================ ITERATION 61 =================
+Remaining Budget = 771.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 76, ΔΦ = 2.20763, Marginal Gain = 0.980502, Cost = 2.25153
+Best Seed Candidate:
+  ID = 2921, ΔΦ = 5.812, Marginal Gain = 1.93733, Cost = 3
+
+SELECTED → SEED 2921
+Budget after iteration = 768.4
+
+================ ITERATION 62 =================
+Remaining Budget = 768.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 9910, ΔΦ = 4.06622, Marginal Gain = 0.996824, Cost = 4.07918
+Best Seed Candidate:
+  ID = 1156, ΔΦ = 4.77, Marginal Gain = 1.49062, Cost = 3.2
+
+SELECTED → SEED 1156
+Budget after iteration = 765.2
+
+================ ITERATION 63 =================
+Remaining Budget = 765.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3095, ΔΦ = 3.69147, Marginal Gain = 1.0201, Cost = 3.61873
+Best Seed Candidate:
+  ID = 4663, ΔΦ = 3.816, Marginal Gain = 1.36286, Cost = 2.8
+
+SELECTED → SEED 4663
+Budget after iteration = 762.4
+
+================ ITERATION 64 =================
+Remaining Budget = 762.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17649, ΔΦ = 0.902809, Marginal Gain = 1.05678, Cost = 0.854302
+Best Seed Candidate:
+  ID = 3376, ΔΦ = 5.502, Marginal Gain = 2.11615, Cost = 2.6
+
+SELECTED → SEED 3376
+Budget after iteration = 759.8
+
+================ ITERATION 65 =================
+Remaining Budget = 759.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15165, ΔΦ = 0.25, Marginal Gain = 0.955777, Cost = 0.261567
+Best Seed Candidate:
+  ID = 4691, ΔΦ = 8.593, Marginal Gain = 1.6525, Cost = 5.2
+
+SELECTED → SEED 4691
+Budget after iteration = 754.6
+
+================ ITERATION 66 =================
+Remaining Budget = 754.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16500, ΔΦ = 0.905258, Marginal Gain = 0.95353, Cost = 0.949376
+Best Seed Candidate:
+  ID = 1123, ΔΦ = 8.021, Marginal Gain = 1.6042, Cost = 5
+
+SELECTED → SEED 1123
+Budget after iteration = 749.6
+
+================ ITERATION 67 =================
+Remaining Budget = 749.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21365, ΔΦ = 0.767614, Marginal Gain = 1.0242, Cost = 0.749477
+Best Seed Candidate:
+  ID = 4337, ΔΦ = 6.937, Marginal Gain = 1.19603, Cost = 5.8
+
+SELECTED → SEED 4337
+Budget after iteration = 743.8
+
+================ ITERATION 68 =================
+Remaining Budget = 743.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21287, ΔΦ = 2.40661, Marginal Gain = 0.980545, Cost = 2.45436
+Best Seed Candidate:
+  ID = 3831, ΔΦ = 9.768, Marginal Gain = 1.43647, Cost = 6.8
+
+SELECTED → SEED 3831
+Budget after iteration = 737
+
+================ ITERATION 69 =================
+Remaining Budget = 737
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19005, ΔΦ = 0.379145, Marginal Gain = 1.03884, Cost = 0.36497
+Best Seed Candidate:
+  ID = 998, ΔΦ = 5.86, Marginal Gain = 1.54211, Cost = 3.8
+
+SELECTED → SEED 998
+Budget after iteration = 733.2
+
+================ ITERATION 70 =================
+Remaining Budget = 733.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 1947, ΔΦ = 1.95376, Marginal Gain = 1.02524, Cost = 1.90566
+Best Seed Candidate:
+  ID = 4531, ΔΦ = 8.92, Marginal Gain = 1.65185, Cost = 5.4
+
+SELECTED → SEED 4531
+Budget after iteration = 727.8
+
+================ ITERATION 71 =================
+Remaining Budget = 727.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 1947, ΔΦ = 1.95376, Marginal Gain = 1.02524, Cost = 1.90566
+Best Seed Candidate:
+  ID = 1446, ΔΦ = 6.614, Marginal Gain = 1.06677, Cost = 6.2
+
+SELECTED → SEED 1446
+Budget after iteration = 721.6
+
+================ ITERATION 72 =================
+Remaining Budget = 721.6
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 10175, ΔΦ = 1.00466, Marginal Gain = 0.965807, Cost = 1.04023
+Best Seed Candidate:
+  ID = 3267, ΔΦ = 3.667, Marginal Gain = 2.03722, Cost = 1.8
+
+SELECTED → SEED 3267
+Budget after iteration = 719.8
+
+================ ITERATION 73 =================
+Remaining Budget = 719.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 4328, ΔΦ = 0.446098, Marginal Gain = 0.994654, Cost = 0.448495
+Best Seed Candidate:
+  ID = 945, ΔΦ = 6.052, Marginal Gain = 1.513, Cost = 4
+
+SELECTED → SEED 945
+Budget after iteration = 715.8
+
+================ ITERATION 74 =================
+Remaining Budget = 715.8
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2050, ΔΦ = 0.390625, Marginal Gain = 0.986045, Cost = 0.396154
+Best Seed Candidate:
+  ID = 4485, ΔΦ = 2.15, Marginal Gain = 2.6875, Cost = 0.8
+
+SELECTED → SEED 4485
+Budget after iteration = 715
+
+================ ITERATION 75 =================
+Remaining Budget = 715
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7670, ΔΦ = 2.88427, Marginal Gain = 0.984591, Cost = 2.92941
+Best Seed Candidate:
+  ID = 176, ΔΦ = 7.386, Marginal Gain = 1.08618, Cost = 6.8
+
+SELECTED → SEED 176
+Budget after iteration = 708.2
+
+================ ITERATION 76 =================
+Remaining Budget = 708.2
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 13412, ΔΦ = 3.16941, Marginal Gain = 1.01029, Cost = 3.13713
+Best Seed Candidate:
+  ID = 3238, ΔΦ = 5.51, Marginal Gain = 1.96786, Cost = 2.8
+
+SELECTED → SEED 3238
+Budget after iteration = 705.4
+
+================ ITERATION 77 =================
+Remaining Budget = 705.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 9709, ΔΦ = 1.31276, Marginal Gain = 1.02072, Cost = 1.28612
+Best Seed Candidate:
+  ID = 697, ΔΦ = 7.802, Marginal Gain = 1.30033, Cost = 6
+
+SELECTED → SEED 697
+Budget after iteration = 699.4
+
+================ ITERATION 78 =================
+Remaining Budget = 699.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 18054, ΔΦ = 1.99134, Marginal Gain = 1.0213, Cost = 1.94981
+Best Seed Candidate:
+  ID = 4960, ΔΦ = 6.268, Marginal Gain = 2.08933, Cost = 3
+
+SELECTED → SEED 4960
+Budget after iteration = 696.4
+
+================ ITERATION 79 =================
+Remaining Budget = 696.4
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8018, ΔΦ = 0.469587, Marginal Gain = 1.03804, Cost = 0.45238
+Best Seed Candidate:
+  ID = 2327, ΔΦ = 3.86, Marginal Gain = 0.919048, Cost = 4.2
+
+SELECTED → BILLBOARD 8018
+Budget after iteration = 695.948
+
+================ ITERATION 80 =================
+Remaining Budget = 695.948
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6684, ΔΦ = 0.877693, Marginal Gain = 0.978594, Cost = 0.896892
+Best Seed Candidate:
+  ID = 2879, ΔΦ = 4.435, Marginal Gain = 1.16711, Cost = 3.8
+
+SELECTED → SEED 2879
+Budget after iteration = 692.148
+
+================ ITERATION 81 =================
+Remaining Budget = 692.148
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14306, ΔΦ = 27.9627, Marginal Gain = 1.00812, Cost = 27.7375
+Best Seed Candidate:
+  ID = 661, ΔΦ = 4.035, Marginal Gain = 1.06184, Cost = 3.8
+
+SELECTED → SEED 661
+Budget after iteration = 688.348
+
+================ ITERATION 82 =================
+Remaining Budget = 688.348
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 12715, ΔΦ = 5.67827, Marginal Gain = 1.01512, Cost = 5.59368
+Best Seed Candidate:
+  ID = 3859, ΔΦ = 6.878, Marginal Gain = 2.02294, Cost = 3.4
+
+SELECTED → SEED 3859
+Budget after iteration = 684.948
+
+================ ITERATION 83 =================
+Remaining Budget = 684.948
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15505, ΔΦ = 1.92283, Marginal Gain = 0.996482, Cost = 1.92962
+Best Seed Candidate:
+  ID = 667, ΔΦ = 2.846, Marginal Gain = 0.837059, Cost = 3.4
+
+SELECTED → BILLBOARD 15505
+Budget after iteration = 683.018
+
+================ ITERATION 84 =================
+Remaining Budget = 683.018
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 11345, ΔΦ = 15.3147, Marginal Gain = 1.00919, Cost = 15.1752
+Best Seed Candidate:
+  ID = 37, ΔΦ = 3.519, Marginal Gain = 0.837857, Cost = 4.2
+
+SELECTED → BILLBOARD 11345
+Budget after iteration = 667.843
+
+================ ITERATION 85 =================
+Remaining Budget = 667.843
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 12596, ΔΦ = 27.5137, Marginal Gain = 0.988948, Cost = 27.8212
+Best Seed Candidate:
+  ID = 2653, ΔΦ = 5.818, Marginal Gain = 1.0031, Cost = 5.8
+
+SELECTED → SEED 2653
+Budget after iteration = 662.043
+
+================ ITERATION 86 =================
+Remaining Budget = 662.043
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3719, ΔΦ = 4.01469, Marginal Gain = 1.01008, Cost = 3.97464
+Best Seed Candidate:
+  ID = 799, ΔΦ = 5.259, Marginal Gain = 1.87821, Cost = 2.8
+
+SELECTED → SEED 799
+Budget after iteration = 659.243
+
+================ ITERATION 87 =================
+Remaining Budget = 659.243
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 10592, ΔΦ = 19.7401, Marginal Gain = 1.00978, Cost = 19.5489
+Best Seed Candidate:
+  ID = 169, ΔΦ = 4.802, Marginal Gain = 1.00042, Cost = 4.8
+
+SELECTED → BILLBOARD 10592
+Budget after iteration = 639.694
+
+================ ITERATION 88 =================
+Remaining Budget = 639.694
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 20888, ΔΦ = 9.07118, Marginal Gain = 0.992453, Cost = 9.14016
+Best Seed Candidate:
+  ID = 4428, ΔΦ = 3.15781, Marginal Gain = 0.986815, Cost = 3.2
+
+SELECTED → BILLBOARD 20888
+Budget after iteration = 630.554
+
+================ ITERATION 89 =================
+Remaining Budget = 630.554
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16903, ΔΦ = 2.71321, Marginal Gain = 0.976388, Cost = 2.77882
+Best Seed Candidate:
+  ID = 473, ΔΦ = 3.95394, Marginal Gain = 1.41212, Cost = 2.8
+
+SELECTED → SEED 473
+Budget after iteration = 627.754
+
+================ ITERATION 90 =================
+Remaining Budget = 627.754
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 13588, ΔΦ = 20.8353, Marginal Gain = 1.00488, Cost = 20.7341
+Best Seed Candidate:
+  ID = 3800, ΔΦ = 3.961, Marginal Gain = 1.165, Cost = 3.4
+
+SELECTED → SEED 3800
+Budget after iteration = 624.354
+
+================ ITERATION 91 =================
+Remaining Budget = 624.354
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7913, ΔΦ = 5.95655, Marginal Gain = 1.00395, Cost = 5.93312
+Best Seed Candidate:
+  ID = 4078, ΔΦ = 2.90284, Marginal Gain = 1.11648, Cost = 2.6
+
+SELECTED → SEED 4078
+Budget after iteration = 621.754
+
+================ ITERATION 92 =================
+Remaining Budget = 621.754
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6597, ΔΦ = 0.679365, Marginal Gain = 1.07542, Cost = 0.631719
+Best Seed Candidate:
+  ID = 1278, ΔΦ = 5.497, Marginal Gain = 1.37425, Cost = 4
+
+SELECTED → SEED 1278
+Budget after iteration = 617.754
+
+================ ITERATION 93 =================
+Remaining Budget = 617.754
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8224, ΔΦ = 0.180839, Marginal Gain = 1.00768, Cost = 0.179461
+Best Seed Candidate:
+  ID = 1275, ΔΦ = 5.847, Marginal Gain = 1.39214, Cost = 4.2
+
+SELECTED → SEED 1275
+Budget after iteration = 613.554
+
+================ ITERATION 94 =================
+Remaining Budget = 613.554
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19332, ΔΦ = 0.359706, Marginal Gain = 1.00141, Cost = 0.3592
+Best Seed Candidate:
+  ID = 620, ΔΦ = 5.022, Marginal Gain = 1.19571, Cost = 4.2
+
+SELECTED → SEED 620
+Budget after iteration = 609.354
+
+================ ITERATION 95 =================
+Remaining Budget = 609.354
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14962, ΔΦ = 6.57291, Marginal Gain = 0.998056, Cost = 6.58571
+Best Seed Candidate:
+  ID = 2022, ΔΦ = 5.57928, Marginal Gain = 1.07294, Cost = 5.2
+
+SELECTED → SEED 2022
+Budget after iteration = 604.154
+
+================ ITERATION 96 =================
+Remaining Budget = 604.154
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 5788, ΔΦ = 6.30429, Marginal Gain = 0.996886, Cost = 6.32398
+Best Seed Candidate:
+  ID = 4032, ΔΦ = 5.938, Marginal Gain = 1.97933, Cost = 3
+
+SELECTED → SEED 4032
+Budget after iteration = 601.154
+
+================ ITERATION 97 =================
+Remaining Budget = 601.154
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 13071, ΔΦ = 4.90184, Marginal Gain = 0.999941, Cost = 4.90213
+Best Seed Candidate:
+  ID = 3103, ΔΦ = 6.87311, Marginal Gain = 1.14552, Cost = 6
+
+SELECTED → SEED 3103
+Budget after iteration = 595.154
+
+================ ITERATION 98 =================
+Remaining Budget = 595.154
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16875, ΔΦ = 0.57333, Marginal Gain = 1.03879, Cost = 0.551919
+Best Seed Candidate:
+  ID = 707, ΔΦ = 3.03889, Marginal Gain = 0.690657, Cost = 4.4
+
+SELECTED → BILLBOARD 16875
+Budget after iteration = 594.602
+
+================ ITERATION 99 =================
+Remaining Budget = 594.602
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2501, ΔΦ = 2.57609, Marginal Gain = 1.0055, Cost = 2.56201
+Best Seed Candidate:
+  ID = 2130, ΔΦ = 3.159, Marginal Gain = 1.053, Cost = 3
+
+SELECTED → SEED 2130
+Budget after iteration = 591.602
+
+================ ITERATION 100 =================
+Remaining Budget = 591.602
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15416, ΔΦ = 1.34917, Marginal Gain = 1.01468, Cost = 1.32966
+Best Seed Candidate:
+  ID = 423, ΔΦ = 5.398, Marginal Gain = 1.42053, Cost = 3.8
+
+SELECTED → SEED 423
+Budget after iteration = 587.802
+
+================ ITERATION 101 =================
+Remaining Budget = 587.802
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19005, ΔΦ = 0.379145, Marginal Gain = 1.03884, Cost = 0.36497
+Best Seed Candidate:
+  ID = 1381, ΔΦ = 5.983, Marginal Gain = 1.10796, Cost = 5.4
+
+SELECTED → SEED 1381
+Budget after iteration = 582.402
+
+================ ITERATION 102 =================
+Remaining Budget = 582.402
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 76, ΔΦ = 2.20763, Marginal Gain = 0.980502, Cost = 2.25153
+Best Seed Candidate:
+  ID = 1563, ΔΦ = 5.41187, Marginal Gain = 0.966405, Cost = 5.6
+
+SELECTED → BILLBOARD 76
+Budget after iteration = 580.15
+
+================ ITERATION 103 =================
+Remaining Budget = 580.15
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19029, ΔΦ = 0.526689, Marginal Gain = 1.02054, Cost = 0.516088
+Best Seed Candidate:
+  ID = 2112, ΔΦ = 4.655, Marginal Gain = 1.10833, Cost = 4.2
+
+SELECTED → SEED 2112
+Budget after iteration = 575.95
+
+================ ITERATION 104 =================
+Remaining Budget = 575.95
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6392, ΔΦ = 2.17821, Marginal Gain = 0.978211, Cost = 2.22673
+Best Seed Candidate:
+  ID = 2701, ΔΦ = 5.199, Marginal Gain = 1.36816, Cost = 3.8
+
+SELECTED → SEED 2701
+Budget after iteration = 572.15
+
+================ ITERATION 105 =================
+Remaining Budget = 572.15
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 18996, ΔΦ = 1.95964, Marginal Gain = 0.978925, Cost = 2.00182
+Best Seed Candidate:
+  ID = 2447, ΔΦ = 5.74385, Marginal Gain = 1.24866, Cost = 4.6
+
+SELECTED → SEED 2447
+Budget after iteration = 567.55
+
+================ ITERATION 106 =================
+Remaining Budget = 567.55
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 13299, ΔΦ = 1.04762, Marginal Gain = 0.980084, Cost = 1.06891
+Best Seed Candidate:
+  ID = 2568, ΔΦ = 4.74585, Marginal Gain = 1.31829, Cost = 3.6
+
+SELECTED → SEED 2568
+Budget after iteration = 563.95
+
+================ ITERATION 107 =================
+Remaining Budget = 563.95
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6009, ΔΦ = 0.67108, Marginal Gain = 0.959127, Cost = 0.699679
+Best Seed Candidate:
+  ID = 2514, ΔΦ = 4.2, Marginal Gain = 1.4, Cost = 3
+
+SELECTED → SEED 2514
+Budget after iteration = 560.95
+
+================ ITERATION 108 =================
+Remaining Budget = 560.95
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3288, ΔΦ = 1.48889, Marginal Gain = 0.968018, Cost = 1.53808
+Best Seed Candidate:
+  ID = 3277, ΔΦ = 3.171, Marginal Gain = 0.990937, Cost = 3.2
+
+SELECTED → SEED 3277
+Budget after iteration = 557.75
+
+================ ITERATION 109 =================
+Remaining Budget = 557.75
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8271, ΔΦ = 1.03084, Marginal Gain = 0.976612, Cost = 1.05552
+Best Seed Candidate:
+  ID = 1799, ΔΦ = 5.45095, Marginal Gain = 1.23885, Cost = 4.4
+
+SELECTED → SEED 1799
+Budget after iteration = 553.35
+
+================ ITERATION 110 =================
+Remaining Budget = 553.35
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3534, ΔΦ = 0.805756, Marginal Gain = 1.02284, Cost = 0.787762
+Best Seed Candidate:
+  ID = 4375, ΔΦ = 5.69458, Marginal Gain = 1.23795, Cost = 4.6
+
+SELECTED → SEED 4375
+Budget after iteration = 548.75
+
+================ ITERATION 111 =================
+Remaining Budget = 548.75
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 10462, ΔΦ = 11.3439, Marginal Gain = 0.970077, Cost = 11.6938
+Best Seed Candidate:
+  ID = 4109, ΔΦ = 4.409, Marginal Gain = 1.04976, Cost = 4.2
+
+SELECTED → SEED 4109
+Budget after iteration = 544.55
+
+================ ITERATION 112 =================
+Remaining Budget = 544.55
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19382, ΔΦ = 1.00601, Marginal Gain = 1.02401, Cost = 0.982421
+Best Seed Candidate:
+  ID = 1534, ΔΦ = 4.914, Marginal Gain = 1.29316, Cost = 3.8
+
+SELECTED → SEED 1534
+Budget after iteration = 540.75
+
+================ ITERATION 113 =================
+Remaining Budget = 540.75
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17649, ΔΦ = 0.902809, Marginal Gain = 1.05678, Cost = 0.854302
+Best Seed Candidate:
+  ID = 1351, ΔΦ = 3.852, Marginal Gain = 1.20375, Cost = 3.2
+
+SELECTED → SEED 1351
+Budget after iteration = 537.55
+
+================ ITERATION 114 =================
+Remaining Budget = 537.55
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19946, ΔΦ = 0.892123, Marginal Gain = 0.998771, Cost = 0.893221
+Best Seed Candidate:
+  ID = 4101, ΔΦ = 4.5, Marginal Gain = 1.25, Cost = 3.6
+
+SELECTED → SEED 4101
+Budget after iteration = 533.95
+
+================ ITERATION 115 =================
+Remaining Budget = 533.95
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 135, ΔΦ = 5.65238, Marginal Gain = 0.954327, Cost = 5.9229
+Best Seed Candidate:
+  ID = 3180, ΔΦ = 5.469, Marginal Gain = 1.24295, Cost = 4.4
+
+SELECTED → SEED 3180
+Budget after iteration = 529.55
+
+================ ITERATION 116 =================
+Remaining Budget = 529.55
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8030, ΔΦ = 3.23436, Marginal Gain = 0.959808, Cost = 3.36979
+Best Seed Candidate:
+  ID = 2430, ΔΦ = 4.001, Marginal Gain = 0.952619, Cost = 4.2
+
+SELECTED → BILLBOARD 8030
+Budget after iteration = 526.18
+
+================ ITERATION 117 =================
+Remaining Budget = 526.18
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17366, ΔΦ = 0.580357, Marginal Gain = 0.998037, Cost = 0.581499
+Best Seed Candidate:
+  ID = 4260, ΔΦ = 5.237, Marginal Gain = 1.09104, Cost = 4.8
+
+SELECTED → SEED 4260
+Budget after iteration = 521.38
+
+================ ITERATION 118 =================
+Remaining Budget = 521.38
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 4069, ΔΦ = 4.7175, Marginal Gain = 0.989895, Cost = 4.76565
+Best Seed Candidate:
+  ID = 2463, ΔΦ = 3.06223, Marginal Gain = 1.09365, Cost = 2.8
+
+SELECTED → SEED 2463
+Budget after iteration = 518.58
+
+================ ITERATION 119 =================
+Remaining Budget = 518.58
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 5875, ΔΦ = 0.797619, Marginal Gain = 1.00807, Cost = 0.791232
+Best Seed Candidate:
+  ID = 1772, ΔΦ = 3.219, Marginal Gain = 1.00594, Cost = 3.2
+
+SELECTED → BILLBOARD 5875
+Budget after iteration = 517.789
+
+================ ITERATION 120 =================
+Remaining Budget = 517.789
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14058, ΔΦ = 6.15431, Marginal Gain = 1.00622, Cost = 6.11627
+Best Seed Candidate:
+  ID = 1657, ΔΦ = 1.916, Marginal Gain = 0.958, Cost = 2
+
+SELECTED → BILLBOARD 14058
+Budget after iteration = 511.673
+
+================ ITERATION 121 =================
+Remaining Budget = 511.673
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6992, ΔΦ = 0.45063, Marginal Gain = 1.0136, Cost = 0.444582
+Best Seed Candidate:
+  ID = 3369, ΔΦ = 2.92702, Marginal Gain = 1.12578, Cost = 2.6
+
+SELECTED → SEED 3369
+Budget after iteration = 509.073
+
+================ ITERATION 122 =================
+Remaining Budget = 509.073
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8189, ΔΦ = 8.66765, Marginal Gain = 0.965206, Cost = 8.9801
+Best Seed Candidate:
+  ID = 630, ΔΦ = 4.123, Marginal Gain = 1.4725, Cost = 2.8
+
+SELECTED → SEED 630
+Budget after iteration = 506.273
+
+================ ITERATION 123 =================
+Remaining Budget = 506.273
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14306, ΔΦ = 27.7841, Marginal Gain = 1.00168, Cost = 27.7375
+Best Seed Candidate:
+  ID = 915, ΔΦ = 4.26344, Marginal Gain = 1.01511, Cost = 4.2
+
+SELECTED → SEED 915
+Budget after iteration = 502.073
+
+================ ITERATION 124 =================
+Remaining Budget = 502.073
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2080, ΔΦ = 3.79762, Marginal Gain = 0.961064, Cost = 3.95147
+Best Seed Candidate:
+  ID = 4189, ΔΦ = 4.604, Marginal Gain = 1.64429, Cost = 2.8
+
+SELECTED → SEED 4189
+Budget after iteration = 499.273
+
+================ ITERATION 125 =================
+Remaining Budget = 499.273
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 4307, ΔΦ = 0.732118, Marginal Gain = 1.03966, Cost = 0.704188
+Best Seed Candidate:
+  ID = 3441, ΔΦ = 2.055, Marginal Gain = 0.790385, Cost = 2.6
+
+SELECTED → BILLBOARD 4307
+Budget after iteration = 498.569
+
+================ ITERATION 126 =================
+Remaining Budget = 498.569
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16866, ΔΦ = 2.65855, Marginal Gain = 1.00594, Cost = 2.64287
+Best Seed Candidate:
+  ID = 280, ΔΦ = 3.461, Marginal Gain = 0.665577, Cost = 5.2
+
+SELECTED → BILLBOARD 16866
+Budget after iteration = 495.926
+
+================ ITERATION 127 =================
+Remaining Budget = 495.926
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16660, ΔΦ = 0.380385, Marginal Gain = 1.00917, Cost = 0.376928
+Best Seed Candidate:
+  ID = 2749, ΔΦ = 2.55957, Marginal Gain = 0.673571, Cost = 3.8
+
+SELECTED → BILLBOARD 16660
+Budget after iteration = 495.549
+
+================ ITERATION 128 =================
+Remaining Budget = 495.549
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14031, ΔΦ = 56.4426, Marginal Gain = 0.987717, Cost = 57.1445
+Best Seed Candidate:
+  ID = 2288, ΔΦ = 4.41556, Marginal Gain = 0.817696, Cost = 5.4
+
+SELECTED → BILLBOARD 14031
+Budget after iteration = 438.404
+
+================ ITERATION 129 =================
+Remaining Budget = 438.404
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15629, ΔΦ = 0.376258, Marginal Gain = 1.01585, Cost = 0.370389
+Best Seed Candidate:
+  ID = 1907, ΔΦ = 4.13523, Marginal Gain = 0.738434, Cost = 5.6
+
+SELECTED → BILLBOARD 15629
+Budget after iteration = 438.034
+
+================ ITERATION 130 =================
+Remaining Budget = 438.034
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16182, ΔΦ = 0.718047, Marginal Gain = 1.02653, Cost = 0.699488
+Best Seed Candidate:
+  ID = 1762, ΔΦ = 2.35517, Marginal Gain = 0.619781, Cost = 3.8
+
+SELECTED → BILLBOARD 16182
+Budget after iteration = 437.335
+
+================ ITERATION 131 =================
+Remaining Budget = 437.335
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2343, ΔΦ = 2.19391, Marginal Gain = 0.999307, Cost = 2.19543
+Best Seed Candidate:
+  ID = 606, ΔΦ = 2.08845, Marginal Gain = 0.65264, Cost = 3.2
+
+SELECTED → BILLBOARD 2343
+Budget after iteration = 435.139
+
+================ ITERATION 132 =================
+Remaining Budget = 435.139
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8156, ΔΦ = 0.873469, Marginal Gain = 1.02147, Cost = 0.855111
+Best Seed Candidate:
+  ID = 1270, ΔΦ = 3.95049, Marginal Gain = 0.987622, Cost = 4
+
+SELECTED → BILLBOARD 8156
+Budget after iteration = 434.284
+
+================ ITERATION 133 =================
+Remaining Budget = 434.284
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 9844, ΔΦ = 3.9832, Marginal Gain = 0.989905, Cost = 4.02382
+Best Seed Candidate:
+  ID = 4939, ΔΦ = 4.23055, Marginal Gain = 0.705092, Cost = 6
+
+SELECTED → BILLBOARD 9844
+Budget after iteration = 430.26
+
+================ ITERATION 134 =================
+Remaining Budget = 430.26
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 4839, ΔΦ = 2.77887, Marginal Gain = 0.979995, Cost = 2.8356
+Best Seed Candidate:
+  ID = 3133, ΔΦ = 2.346, Marginal Gain = 0.902308, Cost = 2.6
+
+SELECTED → BILLBOARD 4839
+Budget after iteration = 427.425
+
+================ ITERATION 135 =================
+Remaining Budget = 427.425
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2681, ΔΦ = 2.75952, Marginal Gain = 0.987839, Cost = 2.7935
+Best Seed Candidate:
+  ID = 4835, ΔΦ = 2.36, Marginal Gain = 0.59, Cost = 4
+
+SELECTED → BILLBOARD 2681
+Budget after iteration = 424.631
+
+================ ITERATION 136 =================
+Remaining Budget = 424.631
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7361, ΔΦ = 2.71137, Marginal Gain = 0.959102, Cost = 2.82699
+Best Seed Candidate:
+  ID = 2197, ΔΦ = 2.90562, Marginal Gain = 0.605338, Cost = 4.8
+
+SELECTED → BILLBOARD 7361
+Budget after iteration = 421.804
+
+================ ITERATION 137 =================
+Remaining Budget = 421.804
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 18641, ΔΦ = 1.57837, Marginal Gain = 1.00081, Cost = 1.5771
+Best Seed Candidate:
+  ID = 4274, ΔΦ = 5.64961, Marginal Gain = 0.856002, Cost = 6.6
+
+SELECTED → BILLBOARD 18641
+Budget after iteration = 420.227
+
+================ ITERATION 138 =================
+Remaining Budget = 420.227
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17366, ΔΦ = 0.580357, Marginal Gain = 0.998037, Cost = 0.581499
+Best Seed Candidate:
+  ID = 1767, ΔΦ = 3.43207, Marginal Gain = 0.780015, Cost = 4.4
+
+SELECTED → BILLBOARD 17366
+Budget after iteration = 419.646
+
+================ ITERATION 139 =================
+Remaining Budget = 419.646
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21181, ΔΦ = 6.7222, Marginal Gain = 0.997256, Cost = 6.7407
+Best Seed Candidate:
+  ID = 4953, ΔΦ = 4.00618, Marginal Gain = 1.00155, Cost = 4
+
+SELECTED → SEED 4953
+Budget after iteration = 415.646
+
+================ ITERATION 140 =================
+Remaining Budget = 415.646
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 9286, ΔΦ = 43.9788, Marginal Gain = 1.00585, Cost = 43.7231
+Best Seed Candidate:
+  ID = 827, ΔΦ = 3.08534, Marginal Gain = 0.550953, Cost = 5.6
+
+SELECTED → BILLBOARD 9286
+Budget after iteration = 371.922
+
+================ ITERATION 141 =================
+Remaining Budget = 371.922
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17649, ΔΦ = 0.902809, Marginal Gain = 1.05678, Cost = 0.854302
+Best Seed Candidate:
+  ID = 4474, ΔΦ = 3.47066, Marginal Gain = 0.788787, Cost = 4.4
+
+SELECTED → BILLBOARD 17649
+Budget after iteration = 371.068
+
+================ ITERATION 142 =================
+Remaining Budget = 371.068
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16674, ΔΦ = 1.61866, Marginal Gain = 1.01571, Cost = 1.59363
+Best Seed Candidate:
+  ID = 1546, ΔΦ = 2.63799, Marginal Gain = 0.599543, Cost = 4.4
+
+SELECTED → BILLBOARD 16674
+Budget after iteration = 369.474
+
+================ ITERATION 143 =================
+Remaining Budget = 369.474
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6873, ΔΦ = 4.35956, Marginal Gain = 1.00921, Cost = 4.31978
+Best Seed Candidate:
+  ID = 4424, ΔΦ = 4.993, Marginal Gain = 1.08543, Cost = 4.6
+
+SELECTED → SEED 4424
+Budget after iteration = 364.874
+
+================ ITERATION 144 =================
+Remaining Budget = 364.874
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 1321, ΔΦ = 1.6496, Marginal Gain = 1.06348, Cost = 1.55114
+Best Seed Candidate:
+  ID = 3244, ΔΦ = 1.80469, Marginal Gain = 0.429688, Cost = 4.2
+
+SELECTED → BILLBOARD 1321
+Budget after iteration = 363.323
+
+================ ITERATION 145 =================
+Remaining Budget = 363.323
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 11397, ΔΦ = 39.0305, Marginal Gain = 0.98733, Cost = 39.5314
+Best Seed Candidate:
+  ID = 3510, ΔΦ = 3.131, Marginal Gain = 0.474394, Cost = 6.6
+
+SELECTED → BILLBOARD 11397
+Budget after iteration = 323.792
+
+================ ITERATION 146 =================
+Remaining Budget = 323.792
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 1096, ΔΦ = 0.477564, Marginal Gain = 1.01639, Cost = 0.469864
+Best Seed Candidate:
+  ID = 354, ΔΦ = 4.54285, Marginal Gain = 0.648979, Cost = 7
+
+SELECTED → BILLBOARD 1096
+Budget after iteration = 323.322
+
+================ ITERATION 147 =================
+Remaining Budget = 323.322
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2752, ΔΦ = 3.93951, Marginal Gain = 1.04508, Cost = 3.76957
+Best Seed Candidate:
+  ID = 4453, ΔΦ = 2.43554, Marginal Gain = 0.936745, Cost = 2.6
+
+SELECTED → BILLBOARD 2752
+Budget after iteration = 319.553
+
+================ ITERATION 148 =================
+Remaining Budget = 319.553
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 4643, ΔΦ = 8.66472, Marginal Gain = 0.989055, Cost = 8.7606
+Best Seed Candidate:
+  ID = 4474, ΔΦ = 2.81875, Marginal Gain = 0.640626, Cost = 4.4
+
+SELECTED → BILLBOARD 4643
+Budget after iteration = 310.792
+
+================ ITERATION 149 =================
+Remaining Budget = 310.792
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19134, ΔΦ = 0.424577, Marginal Gain = 1.02132, Cost = 0.415715
+Best Seed Candidate:
+  ID = 3653, ΔΦ = 1.95913, Marginal Gain = 0.489784, Cost = 4
+
+SELECTED → BILLBOARD 19134
+Budget after iteration = 310.376
+
+================ ITERATION 150 =================
+Remaining Budget = 310.376
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3534, ΔΦ = 0.805756, Marginal Gain = 1.02284, Cost = 0.787762
+Best Seed Candidate:
+  ID = 966, ΔΦ = 3.35715, Marginal Gain = 0.671431, Cost = 5
+
+SELECTED → BILLBOARD 3534
+Budget after iteration = 309.588
+
+================ ITERATION 151 =================
+Remaining Budget = 309.588
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3708, ΔΦ = 3.96737, Marginal Gain = 1.00815, Cost = 3.93528
+Best Seed Candidate:
+  ID = 4474, ΔΦ = 2.81875, Marginal Gain = 0.640626, Cost = 4.4
+
+SELECTED → BILLBOARD 3708
+Budget after iteration = 305.653
+
+================ ITERATION 152 =================
+Remaining Budget = 305.653
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6153, ΔΦ = 0.874935, Marginal Gain = 0.986855, Cost = 0.886589
+Best Seed Candidate:
+  ID = 3384, ΔΦ = 3.15018, Marginal Gain = 0.477301, Cost = 6.6
+
+SELECTED → BILLBOARD 6153
+Budget after iteration = 304.767
+
+================ ITERATION 153 =================
+Remaining Budget = 304.767
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3495, ΔΦ = 2.08036, Marginal Gain = 0.932852, Cost = 2.23011
+Best Seed Candidate:
+  ID = 73, ΔΦ = 3.94175, Marginal Gain = 0.856903, Cost = 4.6
+
+SELECTED → BILLBOARD 3495
+Budget after iteration = 302.536
+
+================ ITERATION 154 =================
+Remaining Budget = 302.536
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17570, ΔΦ = 0.384527, Marginal Gain = 1.00731, Cost = 0.381735
+Best Seed Candidate:
+  ID = 2974, ΔΦ = 3.9382, Marginal Gain = 0.757346, Cost = 5.2
+
+SELECTED → BILLBOARD 17570
+Budget after iteration = 302.155
+
+================ ITERATION 155 =================
+Remaining Budget = 302.155
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6666, ΔΦ = 1.90511, Marginal Gain = 1.00904, Cost = 1.88803
+Best Seed Candidate:
+  ID = 4578, ΔΦ = 2.61522, Marginal Gain = 0.502927, Cost = 5.2
+
+SELECTED → BILLBOARD 6666
+Budget after iteration = 300.267
+
+================ ITERATION 156 =================
+Remaining Budget = 300.267
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 5549, ΔΦ = 25.3703, Marginal Gain = 0.98861, Cost = 25.6626
+Best Seed Candidate:
+  ID = 229, ΔΦ = 3.01815, Marginal Gain = 0.628782, Cost = 4.8
+
+SELECTED → BILLBOARD 5549
+Budget after iteration = 274.604
+
+================ ITERATION 157 =================
+Remaining Budget = 274.604
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6977, ΔΦ = 4.55797, Marginal Gain = 0.968622, Cost = 4.70562
+Best Seed Candidate:
+  ID = 4364, ΔΦ = 5.03278, Marginal Gain = 0.86772, Cost = 5.8
+
+SELECTED → BILLBOARD 6977
+Budget after iteration = 269.898
+
+================ ITERATION 158 =================
+Remaining Budget = 269.898
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 971, ΔΦ = 0.928125, Marginal Gain = 1.01589, Cost = 0.913604
+Best Seed Candidate:
+  ID = 2251, ΔΦ = 0.904, Marginal Gain = 0.2825, Cost = 3.2
+
+SELECTED → BILLBOARD 971
+Budget after iteration = 268.985
+
+================ ITERATION 159 =================
+Remaining Budget = 268.985
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 5217, ΔΦ = 2.78859, Marginal Gain = 0.968431, Cost = 2.8795
+Best Seed Candidate:
+  ID = 4568, ΔΦ = 1.8357, Marginal Gain = 0.417204, Cost = 4.4
+
+SELECTED → BILLBOARD 5217
+Budget after iteration = 266.105
+
+================ ITERATION 160 =================
+Remaining Budget = 266.105
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2080, ΔΦ = 3.79762, Marginal Gain = 0.961064, Cost = 3.95147
+Best Seed Candidate:
+  ID = 1749, ΔΦ = 2.5775, Marginal Gain = 1.07396, Cost = 2.4
+
+SELECTED → SEED 1749
+Budget after iteration = 263.705
+
+================ ITERATION 161 =================
+Remaining Budget = 263.705
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15098, ΔΦ = 2.8039, Marginal Gain = 0.970239, Cost = 2.88991
+Best Seed Candidate:
+  ID = 2294, ΔΦ = 4.58741, Marginal Gain = 0.95571, Cost = 4.8
+
+SELECTED → BILLBOARD 15098
+Budget after iteration = 260.815
+
+================ ITERATION 162 =================
+Remaining Budget = 260.815
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 1963, ΔΦ = 1.61889, Marginal Gain = 1.01353, Cost = 1.59729
+Best Seed Candidate:
+  ID = 4808, ΔΦ = 2.26937, Marginal Gain = 0.709178, Cost = 3.2
+
+SELECTED → BILLBOARD 1963
+Budget after iteration = 259.218
+
+================ ITERATION 163 =================
+Remaining Budget = 259.218
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 839, ΔΦ = 1.51214, Marginal Gain = 0.985986, Cost = 1.53363
+Best Seed Candidate:
+  ID = 2894, ΔΦ = 2.654, Marginal Gain = 0.947857, Cost = 2.8
+
+SELECTED → BILLBOARD 839
+Budget after iteration = 257.685
+
+================ ITERATION 164 =================
+Remaining Budget = 257.685
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 376, ΔΦ = 6.88014, Marginal Gain = 0.996464, Cost = 6.90456
+Best Seed Candidate:
+  ID = 478, ΔΦ = 4.147, Marginal Gain = 1.48107, Cost = 2.8
+
+SELECTED → SEED 478
+Budget after iteration = 254.885
+
+================ ITERATION 165 =================
+Remaining Budget = 254.885
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15679, ΔΦ = 1.2266, Marginal Gain = 0.996448, Cost = 1.23098
+Best Seed Candidate:
+  ID = 229, ΔΦ = 2.54015, Marginal Gain = 0.529198, Cost = 4.8
+
+SELECTED → BILLBOARD 15679
+Budget after iteration = 253.654
+
+================ ITERATION 166 =================
+Remaining Budget = 253.654
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 20755, ΔΦ = 9.41852, Marginal Gain = 1.00986, Cost = 9.32651
+Best Seed Candidate:
+  ID = 888, ΔΦ = 1.81587, Marginal Gain = 0.412698, Cost = 4.4
+
+SELECTED → BILLBOARD 20755
+Budget after iteration = 244.327
+
+================ ITERATION 167 =================
+Remaining Budget = 244.327
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3426, ΔΦ = 0.590295, Marginal Gain = 0.98424, Cost = 0.599747
+Best Seed Candidate:
+  ID = 2926, ΔΦ = 2.65916, Marginal Gain = 0.474851, Cost = 5.6
+
+SELECTED → BILLBOARD 3426
+Budget after iteration = 243.727
+
+================ ITERATION 168 =================
+Remaining Budget = 243.727
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21079, ΔΦ = 3.08593, Marginal Gain = 1.00064, Cost = 3.08394
+Best Seed Candidate:
+  ID = 800, ΔΦ = 2.16879, Marginal Gain = 0.471477, Cost = 4.6
+
+SELECTED → BILLBOARD 21079
+Budget after iteration = 240.643
+
+================ ITERATION 169 =================
+Remaining Budget = 240.643
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6873, ΔΦ = 4.35956, Marginal Gain = 1.00921, Cost = 4.31978
+Best Seed Candidate:
+  ID = 2490, ΔΦ = 2.75219, Marginal Gain = 0.655282, Cost = 4.2
+
+SELECTED → BILLBOARD 6873
+Budget after iteration = 236.324
+
+================ ITERATION 170 =================
+Remaining Budget = 236.324
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 5372, ΔΦ = 0.745301, Marginal Gain = 0.957743, Cost = 0.778185
+Best Seed Candidate:
+  ID = 4898, ΔΦ = 0.377409, Marginal Gain = 0.104836, Cost = 3.6
+
+SELECTED → BILLBOARD 5372
+Budget after iteration = 235.545
+
+================ ITERATION 171 =================
+Remaining Budget = 235.545
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 18135, ΔΦ = 1.52381, Marginal Gain = 0.961445, Cost = 1.58492
+Best Seed Candidate:
+  ID = 2363, ΔΦ = 2.29744, Marginal Gain = 0.425452, Cost = 5.4
+
+SELECTED → BILLBOARD 18135
+Budget after iteration = 233.96
+
+================ ITERATION 172 =================
+Remaining Budget = 233.96
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17607, ΔΦ = 0.721301, Marginal Gain = 1.00871, Cost = 0.71507
+Best Seed Candidate:
+  ID = 1058, ΔΦ = 4.28597, Marginal Gain = 0.595274, Cost = 7.2
+
+SELECTED → BILLBOARD 17607
+Budget after iteration = 233.245
+
+================ ITERATION 173 =================
+Remaining Budget = 233.245
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15140, ΔΦ = 1.81141, Marginal Gain = 0.980775, Cost = 1.84692
+Best Seed Candidate:
+  ID = 1058, ΔΦ = 4.28597, Marginal Gain = 0.595274, Cost = 7.2
+
+SELECTED → BILLBOARD 15140
+Budget after iteration = 231.398
+
+================ ITERATION 174 =================
+Remaining Budget = 231.398
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21336, ΔΦ = 3.60206, Marginal Gain = 1.01393, Cost = 3.55257
+Best Seed Candidate:
+  ID = 1524, ΔΦ = 2.42239, Marginal Gain = 0.417653, Cost = 5.8
+
+SELECTED → BILLBOARD 21336
+Budget after iteration = 227.846
+
+================ ITERATION 175 =================
+Remaining Budget = 227.846
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6315, ΔΦ = 0.782951, Marginal Gain = 1.00543, Cost = 0.778721
+Best Seed Candidate:
+  ID = 227, ΔΦ = 1.99064, Marginal Gain = 0.331773, Cost = 6
+
+SELECTED → BILLBOARD 6315
+Budget after iteration = 227.067
+
+================ ITERATION 176 =================
+Remaining Budget = 227.067
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 4797, ΔΦ = 3.60714, Marginal Gain = 0.976886, Cost = 3.69249
+Best Seed Candidate:
+  ID = 3242, ΔΦ = 1.83875, Marginal Gain = 0.328347, Cost = 5.6
+
+SELECTED → BILLBOARD 4797
+Budget after iteration = 223.375
+
+================ ITERATION 177 =================
+Remaining Budget = 223.375
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19029, ΔΦ = 0.526689, Marginal Gain = 1.02054, Cost = 0.516088
+Best Seed Candidate:
+  ID = 499, ΔΦ = 3.60033, Marginal Gain = 0.600055, Cost = 6
+
+SELECTED → BILLBOARD 19029
+Budget after iteration = 222.859
+
+================ ITERATION 178 =================
+Remaining Budget = 222.859
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3916, ΔΦ = 1.93257, Marginal Gain = 0.996149, Cost = 1.94004
+Best Seed Candidate:
+  ID = 986, ΔΦ = 2.96473, Marginal Gain = 0.478183, Cost = 6.2
+
+SELECTED → BILLBOARD 3916
+Budget after iteration = 220.919
+
+================ ITERATION 179 =================
+Remaining Budget = 220.919
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6411, ΔΦ = 0.529409, Marginal Gain = 0.977837, Cost = 0.541408
+Best Seed Candidate:
+  ID = 1830, ΔΦ = 2.54337, Marginal Gain = 0.605564, Cost = 4.2
+
+SELECTED → BILLBOARD 6411
+Budget after iteration = 220.377
+
+================ ITERATION 180 =================
+Remaining Budget = 220.377
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2879, ΔΦ = 1.5177, Marginal Gain = 0.981752, Cost = 1.54591
+Best Seed Candidate:
+  ID = 4049, ΔΦ = 0.805361, Marginal Gain = 0.183037, Cost = 4.4
+
+SELECTED → BILLBOARD 2879
+Budget after iteration = 218.831
+
+================ ITERATION 181 =================
+Remaining Budget = 218.831
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8577, ΔΦ = 0.186921, Marginal Gain = 1.00099, Cost = 0.186737
+Best Seed Candidate:
+  ID = 871, ΔΦ = 2.002, Marginal Gain = 0.370741, Cost = 5.4
+
+SELECTED → BILLBOARD 8577
+Budget after iteration = 218.645
+
+================ ITERATION 182 =================
+Remaining Budget = 218.645
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 9824, ΔΦ = 9.10924, Marginal Gain = 0.998162, Cost = 9.12602
+Best Seed Candidate:
+  ID = 224, ΔΦ = 3.008, Marginal Gain = 0.791579, Cost = 3.8
+
+SELECTED → BILLBOARD 9824
+Budget after iteration = 209.519
+
+================ ITERATION 183 =================
+Remaining Budget = 209.519
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17786, ΔΦ = 0.5375, Marginal Gain = 1.01898, Cost = 0.527489
+Best Seed Candidate:
+  ID = 4770, ΔΦ = 1.13, Marginal Gain = 0.209259, Cost = 5.4
+
+SELECTED → BILLBOARD 17786
+Budget after iteration = 208.991
+
+================ ITERATION 184 =================
+Remaining Budget = 208.991
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 20065, ΔΦ = 1.01835, Marginal Gain = 1.0222, Cost = 0.996236
+Best Seed Candidate:
+  ID = 971, ΔΦ = 1.52414, Marginal Gain = 0.476295, Cost = 3.2
+
+SELECTED → BILLBOARD 20065
+Budget after iteration = 207.995
+
+================ ITERATION 185 =================
+Remaining Budget = 207.995
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21310, ΔΦ = 4.74139, Marginal Gain = 0.985722, Cost = 4.81007
+Best Seed Candidate:
+  ID = 1064, ΔΦ = 1.69435, Marginal Gain = 0.423589, Cost = 4
+
+SELECTED → BILLBOARD 21310
+Budget after iteration = 203.185
+
+================ ITERATION 186 =================
+Remaining Budget = 203.185
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19842, ΔΦ = 2.61672, Marginal Gain = 0.972918, Cost = 2.68956
+Best Seed Candidate:
+  ID = 3554, ΔΦ = 2.59538, Marginal Gain = 0.447479, Cost = 5.8
+
+SELECTED → BILLBOARD 19842
+Budget after iteration = 200.495
+
+================ ITERATION 187 =================
+Remaining Budget = 200.495
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7347, ΔΦ = 1.19431, Marginal Gain = 0.958784, Cost = 1.24566
+Best Seed Candidate:
+  ID = 2955, ΔΦ = 1.58771, Marginal Gain = 0.294021, Cost = 5.4
+
+SELECTED → BILLBOARD 7347
+Budget after iteration = 199.249
+
+================ ITERATION 188 =================
+Remaining Budget = 199.249
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3392, ΔΦ = 4.00935, Marginal Gain = 0.993096, Cost = 4.03723
+Best Seed Candidate:
+  ID = 3844, ΔΦ = 1.48172, Marginal Gain = 0.308691, Cost = 4.8
+
+SELECTED → BILLBOARD 3392
+Budget after iteration = 195.212
+
+================ ITERATION 189 =================
+Remaining Budget = 195.212
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16590, ΔΦ = 1.41722, Marginal Gain = 1.04315, Cost = 1.3586
+Best Seed Candidate:
+  ID = 2386, ΔΦ = 2.51308, Marginal Gain = 0.571154, Cost = 4.4
+
+SELECTED → BILLBOARD 16590
+Budget after iteration = 193.854
+
+================ ITERATION 190 =================
+Remaining Budget = 193.854
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2148, ΔΦ = 1.65, Marginal Gain = 1.02481, Cost = 1.61006
+Best Seed Candidate:
+  ID = 3893, ΔΦ = 3.95006, Marginal Gain = 0.858709, Cost = 4.6
+
+SELECTED → BILLBOARD 2148
+Budget after iteration = 192.244
+
+================ ITERATION 191 =================
+Remaining Budget = 192.244
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 1228, ΔΦ = 1.55137, Marginal Gain = 1.02374, Cost = 1.5154
+Best Seed Candidate:
+  ID = 966, ΔΦ = 1.58561, Marginal Gain = 0.317123, Cost = 5
+
+SELECTED → BILLBOARD 1228
+Budget after iteration = 190.728
+
+================ ITERATION 192 =================
+Remaining Budget = 190.728
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 14962, ΔΦ = 6.39799, Marginal Gain = 0.971495, Cost = 6.58571
+Best Seed Candidate:
+  ID = 1332, ΔΦ = 0.843351, Marginal Gain = 0.145405, Cost = 5.8
+
+SELECTED → BILLBOARD 14962
+Budget after iteration = 184.143
+
+================ ITERATION 193 =================
+Remaining Budget = 184.143
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 10731, ΔΦ = 1.68975, Marginal Gain = 1.00714, Cost = 1.67776
+Best Seed Candidate:
+  ID = 3772, ΔΦ = 2.59924, Marginal Gain = 0.519848, Cost = 5
+
+SELECTED → BILLBOARD 10731
+Budget after iteration = 182.465
+
+================ ITERATION 194 =================
+Remaining Budget = 182.465
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19387, ΔΦ = 0.677083, Marginal Gain = 0.975741, Cost = 0.693917
+Best Seed Candidate:
+  ID = 4557, ΔΦ = 2.71506, Marginal Gain = 0.798547, Cost = 3.4
+
+SELECTED → BILLBOARD 19387
+Budget after iteration = 181.771
+
+================ ITERATION 195 =================
+Remaining Budget = 181.771
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 10888, ΔΦ = 18.4591, Marginal Gain = 0.972013, Cost = 18.9906
+Best Seed Candidate:
+  ID = 4394, ΔΦ = 3.05317, Marginal Gain = 0.508862, Cost = 6
+
+SELECTED → BILLBOARD 10888
+Budget after iteration = 162.78
+
+================ ITERATION 196 =================
+Remaining Budget = 162.78
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 18850, ΔΦ = 1.59134, Marginal Gain = 1.00291, Cost = 1.58672
+Best Seed Candidate:
+  ID = 224, ΔΦ = 3.008, Marginal Gain = 0.791579, Cost = 3.8
+
+SELECTED → BILLBOARD 18850
+Budget after iteration = 161.194
+
+================ ITERATION 197 =================
+Remaining Budget = 161.194
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3324, ΔΦ = 1.22375, Marginal Gain = 0.979489, Cost = 1.24937
+Best Seed Candidate:
+  ID = 4599, ΔΦ = 1.83019, Marginal Gain = 0.457548, Cost = 4
+
+SELECTED → BILLBOARD 3324
+Budget after iteration = 159.944
+
+================ ITERATION 198 =================
+Remaining Budget = 159.944
+BB sample size = 110
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7955, ΔΦ = 0.268167, Marginal Gain = 1.0447, Cost = 0.256694
+Best Seed Candidate:
+  ID = 4806, ΔΦ = 2.73432, Marginal Gain = 0.52583, Cost = 5.2
+
+SELECTED → BILLBOARD 7955
+Budget after iteration = 159.687
+
+================ ITERATION 199 =================
+Remaining Budget = 159.687
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3994, ΔΦ = 2.38338, Marginal Gain = 0.978915, Cost = 2.43472
+Best Seed Candidate:
+  ID = 1487, ΔΦ = 2.09815, Marginal Gain = 0.617103, Cost = 3.4
+
+SELECTED → BILLBOARD 3994
+Budget after iteration = 157.253
+
+================ ITERATION 200 =================
+Remaining Budget = 157.253
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 18315, ΔΦ = 2.33213, Marginal Gain = 0.970118, Cost = 2.40397
+Best Seed Candidate:
+  ID = 1515, ΔΦ = 1.85235, Marginal Gain = 0.463089, Cost = 4
+
+SELECTED → BILLBOARD 18315
+Budget after iteration = 154.849
+
+================ ITERATION 201 =================
+Remaining Budget = 154.849
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8523, ΔΦ = 3.15733, Marginal Gain = 1.01691, Cost = 3.10482
+Best Seed Candidate:
+  ID = 299, ΔΦ = 1.43639, Marginal Gain = 0.326452, Cost = 4.4
+
+SELECTED → BILLBOARD 8523
+Budget after iteration = 151.744
+
+================ ITERATION 202 =================
+Remaining Budget = 151.744
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 5092, ΔΦ = 2.06124, Marginal Gain = 0.943055, Cost = 2.1857
+Best Seed Candidate:
+  ID = 1913, ΔΦ = 1.50567, Marginal Gain = 0.313682, Cost = 4.8
+
+SELECTED → BILLBOARD 5092
+Budget after iteration = 149.558
+
+================ ITERATION 203 =================
+Remaining Budget = 149.558
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15080, ΔΦ = 4.67359, Marginal Gain = 0.992512, Cost = 4.70885
+Best Seed Candidate:
+  ID = 3354, ΔΦ = 1.338, Marginal Gain = 0.247778, Cost = 5.4
+
+SELECTED → BILLBOARD 15080
+Budget after iteration = 144.849
+
+================ ITERATION 204 =================
+Remaining Budget = 144.849
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15102, ΔΦ = 4.57171, Marginal Gain = 0.94873, Cost = 4.81877
+Best Seed Candidate:
+  ID = 1663, ΔΦ = 3.43068, Marginal Gain = 0.536044, Cost = 6.4
+
+SELECTED → BILLBOARD 15102
+Budget after iteration = 140.031
+
+================ ITERATION 205 =================
+Remaining Budget = 140.031
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8393, ΔΦ = 1.70829, Marginal Gain = 1.00771, Cost = 1.69523
+Best Seed Candidate:
+  ID = 4269, ΔΦ = 2.96033, Marginal Gain = 0.616734, Cost = 4.8
+
+SELECTED → BILLBOARD 8393
+Budget after iteration = 138.335
+
+================ ITERATION 206 =================
+Remaining Budget = 138.335
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6436, ΔΦ = 2.03571, Marginal Gain = 0.983853, Cost = 2.06912
+Best Seed Candidate:
+  ID = 4706, ΔΦ = 2.62189, Marginal Gain = 0.364152, Cost = 7.2
+
+SELECTED → BILLBOARD 6436
+Budget after iteration = 136.266
+
+================ ITERATION 207 =================
+Remaining Budget = 136.266
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 5499, ΔΦ = 11.0506, Marginal Gain = 0.969596, Cost = 11.3971
+Best Seed Candidate:
+  ID = 1783, ΔΦ = 0.749213, Marginal Gain = 0.178384, Cost = 4.2
+
+SELECTED → BILLBOARD 5499
+Budget after iteration = 124.869
+
+================ ITERATION 208 =================
+Remaining Budget = 124.869
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6714, ΔΦ = 0.812157, Marginal Gain = 0.948007, Cost = 0.856699
+Best Seed Candidate:
+  ID = 439, ΔΦ = 2.03745, Marginal Gain = 0.783635, Cost = 2.6
+
+SELECTED → BILLBOARD 6714
+Budget after iteration = 124.012
+
+================ ITERATION 209 =================
+Remaining Budget = 124.012
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6713, ΔΦ = 1.38685, Marginal Gain = 0.942627, Cost = 1.47126
+Best Seed Candidate:
+  ID = 2662, ΔΦ = 1.71854, Marginal Gain = 0.409176, Cost = 4.2
+
+SELECTED → BILLBOARD 6713
+Budget after iteration = 122.541
+
+================ ITERATION 210 =================
+Remaining Budget = 122.541
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 4030, ΔΦ = 3.88819, Marginal Gain = 0.907877, Cost = 4.28273
+Best Seed Candidate:
+  ID = 4786, ΔΦ = 2.10662, Marginal Gain = 0.421323, Cost = 5
+
+SELECTED → BILLBOARD 4030
+Budget after iteration = 118.258
+
+================ ITERATION 211 =================
+Remaining Budget = 118.258
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17294, ΔΦ = 1.81964, Marginal Gain = 0.971021, Cost = 1.87394
+Best Seed Candidate:
+  ID = 3001, ΔΦ = 2.15302, Marginal Gain = 0.448545, Cost = 4.8
+
+SELECTED → BILLBOARD 17294
+Budget after iteration = 116.385
+
+================ ITERATION 212 =================
+Remaining Budget = 116.385
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19457, ΔΦ = 0.16631, Marginal Gain = 0.959396, Cost = 0.173348
+Best Seed Candidate:
+  ID = 2174, ΔΦ = 0.942908, Marginal Gain = 0.336753, Cost = 2.8
+
+SELECTED → BILLBOARD 19457
+Budget after iteration = 116.211
+
+================ ITERATION 213 =================
+Remaining Budget = 116.211
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3053, ΔΦ = 0.291574, Marginal Gain = 0.961009, Cost = 0.303404
+Best Seed Candidate:
+  ID = 3185, ΔΦ = 3.08608, Marginal Gain = 0.551085, Cost = 5.6
+
+SELECTED → BILLBOARD 3053
+Budget after iteration = 115.908
+
+================ ITERATION 214 =================
+Remaining Budget = 115.908
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 1801, ΔΦ = 6.41073, Marginal Gain = 0.937804, Cost = 6.8359
+Best Seed Candidate:
+  ID = 4415, ΔΦ = 2.79174, Marginal Gain = 0.634487, Cost = 4.4
+
+SELECTED → BILLBOARD 1801
+Budget after iteration = 109.072
+
+================ ITERATION 215 =================
+Remaining Budget = 109.072
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8545, ΔΦ = 0.912202, Marginal Gain = 0.988904, Cost = 0.922438
+Best Seed Candidate:
+  ID = 4636, ΔΦ = 2.54188, Marginal Gain = 0.847293, Cost = 3
+
+SELECTED → BILLBOARD 8545
+Budget after iteration = 108.149
+
+================ ITERATION 216 =================
+Remaining Budget = 108.149
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 719, ΔΦ = 2.40735, Marginal Gain = 0.930994, Cost = 2.58578
+Best Seed Candidate:
+  ID = 385, ΔΦ = 2.42489, Marginal Gain = 0.505185, Cost = 4.8
+
+SELECTED → BILLBOARD 719
+Budget after iteration = 105.564
+
+================ ITERATION 217 =================
+Remaining Budget = 105.564
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19143, ΔΦ = 4.68996, Marginal Gain = 0.989554, Cost = 4.73947
+Best Seed Candidate:
+  ID = 4913, ΔΦ = 2.771, Marginal Gain = 0.815, Cost = 3.4
+
+SELECTED → BILLBOARD 19143
+Budget after iteration = 100.824
+
+================ ITERATION 218 =================
+Remaining Budget = 100.824
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7243, ΔΦ = 0.96131, Marginal Gain = 0.958256, Cost = 1.00319
+Best Seed Candidate:
+  ID = 384, ΔΦ = 4.50165, Marginal Gain = 0.865702, Cost = 5.2
+
+SELECTED → BILLBOARD 7243
+Budget after iteration = 99.821
+
+================ ITERATION 219 =================
+Remaining Budget = 99.821
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6597, ΔΦ = 0.679365, Marginal Gain = 1.07542, Cost = 0.631719
+Best Seed Candidate:
+  ID = 1975, ΔΦ = 1.78918, Marginal Gain = 0.470837, Cost = 3.8
+
+SELECTED → BILLBOARD 6597
+Budget after iteration = 99.1893
+
+================ ITERATION 220 =================
+Remaining Budget = 99.1893
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 8218, ΔΦ = 1.0031, Marginal Gain = 1.00015, Cost = 1.00295
+Best Seed Candidate:
+  ID = 1455, ΔΦ = 2.5805, Marginal Gain = 0.516101, Cost = 5
+
+SELECTED → BILLBOARD 8218
+Budget after iteration = 98.1864
+
+================ ITERATION 221 =================
+Remaining Budget = 98.1864
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15214, ΔΦ = 0.368254, Marginal Gain = 1.00542, Cost = 0.366269
+Best Seed Candidate:
+  ID = 3361, ΔΦ = 3.1561, Marginal Gain = 0.49314, Cost = 6.4
+
+SELECTED → BILLBOARD 15214
+Budget after iteration = 97.8201
+
+================ ITERATION 222 =================
+Remaining Budget = 97.8201
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 18517, ΔΦ = 1.41071, Marginal Gain = 0.979137, Cost = 1.44077
+Best Seed Candidate:
+  ID = 2099, ΔΦ = 3.10815, Marginal Gain = 0.379042, Cost = 8.2
+
+SELECTED → BILLBOARD 18517
+Budget after iteration = 96.3793
+
+================ ITERATION 223 =================
+Remaining Budget = 96.3793
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6043, ΔΦ = 0.293478, Marginal Gain = 0.926458, Cost = 0.316775
+Best Seed Candidate:
+  ID = 1228, ΔΦ = 2.94546, Marginal Gain = 0.566436, Cost = 5.2
+
+SELECTED → BILLBOARD 6043
+Budget after iteration = 96.0625
+
+================ ITERATION 224 =================
+Remaining Budget = 96.0625
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6177, ΔΦ = 0.976117, Marginal Gain = 0.985931, Cost = 0.990046
+Best Seed Candidate:
+  ID = 1414, ΔΦ = 1.07839, Marginal Gain = 0.336996, Cost = 3.2
+
+SELECTED → BILLBOARD 6177
+Budget after iteration = 95.0725
+
+================ ITERATION 225 =================
+Remaining Budget = 95.0725
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16313, ΔΦ = 1.88214, Marginal Gain = 0.894451, Cost = 2.10424
+Best Seed Candidate:
+  ID = 2419, ΔΦ = 2.302, Marginal Gain = 0.426296, Cost = 5.4
+
+SELECTED → BILLBOARD 16313
+Budget after iteration = 92.9682
+
+================ ITERATION 226 =================
+Remaining Budget = 92.9682
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15306, ΔΦ = 1.01772, Marginal Gain = 0.947702, Cost = 1.07388
+Best Seed Candidate:
+  ID = 3310, ΔΦ = 2.72639, Marginal Gain = 0.619633, Cost = 4.4
+
+SELECTED → BILLBOARD 15306
+Budget after iteration = 91.8944
+
+================ ITERATION 227 =================
+Remaining Budget = 91.8944
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 16447, ΔΦ = 2.96429, Marginal Gain = 0.987717, Cost = 3.00115
+Best Seed Candidate:
+  ID = 384, ΔΦ = 4.50165, Marginal Gain = 0.865702, Cost = 5.2
+
+SELECTED → BILLBOARD 16447
+Budget after iteration = 88.8932
+
+================ ITERATION 228 =================
+Remaining Budget = 88.8932
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7337, ΔΦ = 2.53899, Marginal Gain = 0.985048, Cost = 2.57753
+Best Seed Candidate:
+  ID = 986, ΔΦ = 3.04033, Marginal Gain = 0.490377, Cost = 6.2
+
+SELECTED → BILLBOARD 7337
+Budget after iteration = 86.3157
+
+================ ITERATION 229 =================
+Remaining Budget = 86.3157
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 20640, ΔΦ = 2.94259, Marginal Gain = 0.974184, Cost = 3.02056
+Best Seed Candidate:
+  ID = 131, ΔΦ = 1.73464, Marginal Gain = 0.433661, Cost = 4
+
+SELECTED → BILLBOARD 20640
+Budget after iteration = 83.2951
+
+================ ITERATION 230 =================
+Remaining Budget = 83.2951
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 684, ΔΦ = 2.76427, Marginal Gain = 0.969493, Cost = 2.85126
+Best Seed Candidate:
+  ID = 2295, ΔΦ = 2.9516, Marginal Gain = 0.476064, Cost = 6.2
+
+SELECTED → BILLBOARD 684
+Budget after iteration = 80.4439
+
+================ ITERATION 231 =================
+Remaining Budget = 80.4439
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 5773, ΔΦ = 2.38688, Marginal Gain = 0.956765, Cost = 2.49474
+Best Seed Candidate:
+  ID = 4913, ΔΦ = 2.771, Marginal Gain = 0.815, Cost = 3.4
+
+SELECTED → BILLBOARD 5773
+Budget after iteration = 77.9491
+
+================ ITERATION 232 =================
+Remaining Budget = 77.9491
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 12992, ΔΦ = 28.7857, Marginal Gain = 0.949663, Cost = 30.3115
+Best Seed Candidate:
+  ID = 992, ΔΦ = 2.02957, Marginal Gain = 0.461266, Cost = 4.4
+
+SELECTED → BILLBOARD 12992
+Budget after iteration = 47.6377
+
+================ ITERATION 233 =================
+Remaining Budget = 47.6377
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15574, ΔΦ = 0.354167, Marginal Gain = 0.930622, Cost = 0.38057
+Best Seed Candidate:
+  ID = 1168, ΔΦ = 2.24124, Marginal Gain = 0.659189, Cost = 3.4
+
+SELECTED → BILLBOARD 15574
+Budget after iteration = 47.2571
+
+================ ITERATION 234 =================
+Remaining Budget = 47.2571
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17301, ΔΦ = 1.59265, Marginal Gain = 1.0282, Cost = 1.54896
+Best Seed Candidate:
+  ID = 368, ΔΦ = 1.62775, Marginal Gain = 0.353858, Cost = 4.6
+
+SELECTED → BILLBOARD 17301
+Budget after iteration = 45.7081
+
+================ ITERATION 235 =================
+Remaining Budget = 45.7081
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7309, ΔΦ = 0.785714, Marginal Gain = 0.957727, Cost = 0.820395
+Best Seed Candidate:
+  ID = 3415, ΔΦ = 1.67364, Marginal Gain = 0.440432, Cost = 3.8
+
+SELECTED → BILLBOARD 7309
+Budget after iteration = 44.8877
+
+================ ITERATION 236 =================
+Remaining Budget = 44.8877
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 1072, ΔΦ = 0.443881, Marginal Gain = 1.0087, Cost = 0.440052
+Best Seed Candidate:
+  ID = 1022, ΔΦ = 1.40542, Marginal Gain = 0.390393, Cost = 3.6
+
+SELECTED → BILLBOARD 1072
+Budget after iteration = 44.4477
+
+================ ITERATION 237 =================
+Remaining Budget = 44.4477
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7627, ΔΦ = 0.587963, Marginal Gain = 0.967373, Cost = 0.607793
+Best Seed Candidate:
+  ID = 86, ΔΦ = 5.62138, Marginal Gain = 0.826673, Cost = 6.8
+
+SELECTED → BILLBOARD 7627
+Budget after iteration = 43.8399
+
+================ ITERATION 238 =================
+Remaining Budget = 43.8399
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21181, ΔΦ = 6.7222, Marginal Gain = 0.997256, Cost = 6.7407
+Best Seed Candidate:
+  ID = 971, ΔΦ = 1.56525, Marginal Gain = 0.489142, Cost = 3.2
+
+SELECTED → BILLBOARD 21181
+Budget after iteration = 37.0992
+
+================ ITERATION 239 =================
+Remaining Budget = 37.0992
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 18797, ΔΦ = 0.776216, Marginal Gain = 0.993188, Cost = 0.78154
+Best Seed Candidate:
+  ID = 3659, ΔΦ = 1.4285, Marginal Gain = 0.204072, Cost = 7
+
+SELECTED → BILLBOARD 18797
+Budget after iteration = 36.3177
+
+================ ITERATION 240 =================
+Remaining Budget = 36.3177
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17012, ΔΦ = 3.80944, Marginal Gain = 0.996528, Cost = 3.82271
+Best Seed Candidate:
+  ID = 1427, ΔΦ = 2.54324, Marginal Gain = 0.397381, Cost = 6.4
+
+SELECTED → BILLBOARD 17012
+Budget after iteration = 32.495
+
+================ ITERATION 241 =================
+Remaining Budget = 32.495
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 17761, ΔΦ = 0.951384, Marginal Gain = 0.956277, Cost = 0.994883
+Best Seed Candidate:
+  ID = 785, ΔΦ = 3.38049, Marginal Gain = 0.626017, Cost = 5.4
+
+SELECTED → BILLBOARD 17761
+Budget after iteration = 31.5001
+
+================ ITERATION 242 =================
+Remaining Budget = 31.5001
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 1641, ΔΦ = 9.67672, Marginal Gain = 0.931429, Cost = 10.3891
+Best Seed Candidate:
+  ID = 3893, ΔΦ = 4.00875, Marginal Gain = 0.871468, Cost = 4.6
+
+SELECTED → BILLBOARD 1641
+Budget after iteration = 21.1109
+
+================ ITERATION 243 =================
+Remaining Budget = 21.1109
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21551, ΔΦ = 0.25, Marginal Gain = 0.968401, Cost = 0.258158
+Best Seed Candidate:
+  ID = 803, ΔΦ = 2.18478, Marginal Gain = 0.474953, Cost = 4.6
+
+SELECTED → BILLBOARD 21551
+Budget after iteration = 20.8528
+
+================ ITERATION 244 =================
+Remaining Budget = 20.8528
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21499, ΔΦ = 0.347364, Marginal Gain = 0.97816, Cost = 0.35512
+Best Seed Candidate:
+  ID = 3185, ΔΦ = 3.13347, Marginal Gain = 0.559548, Cost = 5.6
+
+SELECTED → BILLBOARD 21499
+Budget after iteration = 20.4977
+
+================ ITERATION 245 =================
+Remaining Budget = 20.4977
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 3739, ΔΦ = 3.35035, Marginal Gain = 0.939331, Cost = 3.56675
+Best Seed Candidate:
+  ID = 1614, ΔΦ = 3.78822, Marginal Gain = 0.947054, Cost = 4
+
+SELECTED → SEED 1614
+Budget after iteration = 16.4977
+
+================ ITERATION 246 =================
+Remaining Budget = 16.4977
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 19774, ΔΦ = 3.78567, Marginal Gain = 0.921442, Cost = 4.10842
+Best Seed Candidate:
+  ID = 3364, ΔΦ = 3.88955, Marginal Gain = 0.926084, Cost = 4.2
+
+SELECTED → SEED 3364
+Budget after iteration = 12.2977
+
+================ ITERATION 247 =================
+Remaining Budget = 12.2977
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 15093, ΔΦ = 4.55442, Marginal Gain = 0.937727, Cost = 4.85687
+Best Seed Candidate:
+  ID = 3882, ΔΦ = 3.63421, Marginal Gain = 1.06889, Cost = 3.4
+
+SELECTED → SEED 3882
+Budget after iteration = 8.89767
+
+================ ITERATION 248 =================
+Remaining Budget = 8.89767
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 6539, ΔΦ = 0.671131, Marginal Gain = 0.940447, Cost = 0.71363
+Best Seed Candidate:
+  ID = 1832, ΔΦ = 3.97353, Marginal Gain = 1.24173, Cost = 3.2
+
+SELECTED → SEED 1832
+Budget after iteration = 5.69767
+
+================ ITERATION 249 =================
+Remaining Budget = 5.69767
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 2888, ΔΦ = 0.986842, Marginal Gain = 0.985651, Cost = 1.00121
+Best Seed Candidate:
+  ID = 4939, ΔΦ = 6.59998, Marginal Gain = 1.1, Cost = 6
+
+Skipping infeasible candidates and continuing search.
+Budget after iteration = 5.69767
+
+================ ITERATION 250 =================
+Remaining Budget = 5.69767
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 848, ΔΦ = 1.7029, Marginal Gain = 0.982144, Cost = 1.73386
+Best Seed Candidate:
+  ID = 1503, ΔΦ = 2.52662, Marginal Gain = 1.14846, Cost = 2.2
+
+SELECTED → SEED 1503
+Budget after iteration = 3.49767
+
+================ ITERATION 251 =================
+Remaining Budget = 3.49767
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 21362, ΔΦ = 3.32269, Marginal Gain = 1.01315, Cost = 3.27957
+Best Seed Candidate:
+  ID = 2904, ΔΦ = 4.89067, Marginal Gain = 1.28702, Cost = 3.8
+
+Skipping infeasible candidates and continuing search.
+Budget after iteration = 3.49767
+
+================ ITERATION 252 =================
+Remaining Budget = 3.49767
+BB sample size = 109
+SN sample size = 25
+
+Best Billboard Candidate:
+  ID = 7303, ΔΦ = 0.944728, Marginal Gain = 0.940818, Cost = 1.00416
+Best Seed Candidate:
+  ID = 4252, ΔΦ = 5.73178, Marginal Gain = 1.68582, Cost = 3.4
+
+SELECTED → SEED 4252
+Budget after iteration = 0.0976712
+
+===== FINAL SUMMARY =====
+Number of Billboards allocated: 126
+Number of Seed nodes allocated: 124
+Influence from Billboards: 502.716
+Influence from Seeds: 889.836
+Billboard cost: 524.302 (52.4302%)
+Seed cost: 475.6 (47.56%)
+Total Influence = 1407.82
+
+Total execution time: 48423.8 seconds

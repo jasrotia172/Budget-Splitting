@@ -1,0 +1,24 @@
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard slots: 21719
+Billboard ID = CSV row number (starting from 2)
+Loaded user–billboard influence (CSV row number IDs)
+No. of Seed nodes : 12
+No. of Billboard slots allocated : 21
+Influence due to Billboards : 0.868891
+Influence due to Seed Nodes : 15.338
+Total Influence : 16.2069
+
+Total execution time: 28.4771 seconds
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard slots: 21719
+Billboard ID = CSV row number (starting from 2)
+Loaded user–billboard influence (CSV row number IDs)
+No. of Seed nodes : 12
+No. of Billboard slots allocated : 21
+Influence due to Billboards : 0.868891
+Influence due to Seed Nodes : 15.338
+Total Influence : 16.2069
+
+Total execution time: 33.2276 seconds

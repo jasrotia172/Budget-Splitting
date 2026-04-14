@@ -1,0 +1,45 @@
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard data
+Total billboard slots: 21719
+Billboard ID = B_index column
+Loaded user–billboard influence for 1580 users (Billboard ID = B_index)
+Budget allocated to BB : 31.3859
+Budget allocated to SN : 1468.2
+No. of Seed nodes : 54
+No. of Billboard slots allocated : 142
+Influence due to Billboards : 23.6624
+Influence due to Seed Nodes : 156.565
+Total Influence : 180.227
+
+Total execution time: 4.97958 seconds
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard data
+Total billboard slots: 21719
+Billboard ID = B_index column
+Loaded user–billboard influence for 1580 users (Billboard ID = B_index)
+Budget allocated to BB : 30.6338
+Budget allocated to SN : 1468.85
+No. of Seed nodes : 55
+No. of Billboard slots allocated : 153
+Influence due to Billboards : 23.7222
+Influence due to Seed Nodes : 157.82
+Total Influence : 181.542
+
+Total execution time: 5.28849 seconds
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard data
+Total billboard slots: 21719
+Billboard ID = B_index column
+Loaded user–billboard influence for 1580 users (Billboard ID = B_index)
+Budget allocated to BB : 30.7848
+Budget allocated to SN : 1468.85
+No. of Seed nodes : 55
+No. of Billboard slots allocated : 34
+Influence due to Billboards : 23.7222
+Influence due to Seed Nodes : 157.82
+Total Influence : 181.542
+
+Total execution time: 4.28412 seconds

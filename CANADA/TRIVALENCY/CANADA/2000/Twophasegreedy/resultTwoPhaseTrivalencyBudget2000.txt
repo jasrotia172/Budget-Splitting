@@ -1,0 +1,112 @@
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard data:
+  Total billboard slots: 21719
+  Billboard ID = CSV row number (starting from 2)
+Loaded user–billboard influence for 1580 users (Billboard ID = CSV row number)
+
+===== TWO-PHASE GREEDY INITIALIZATION =====
+[Best BB] ID = 2589, Φ({b},∅) = 0.999952, Ratio = 0.534214
+[Best SN] ID = 1872, Φ(∅,{s}) = 10.686, Ratio = 0.274755
+Best Billboard singleton: ID = 2589, Φ = 0.999952, Cost = 1.87182
+Best Seed singleton: ID = 1872, Φ = 10.686, Cost = 38.8928
+SELECTED → BOTH | BILLBOARD = 2589 , SEED = 1872
+Remaining Budget after initialization = 1959.24
+Average Seed Cost  = 80
+Average Billboard Cost  = 6.16615
+Step-1 Combined PQ size = 8456
+SELECTED → SEED 63579 | Cost = 894.535
+Remaining Budget = 1064.7
+SELECTED → BILLBOARD 2767 | Cost = 54.4296
+Remaining Budget = 1010.27
+SELECTED → SEED 44945 | Cost = 207.428
+Remaining Budget = 802.842
+SELECTED → SEED 8318 | Cost = 674.142
+Remaining Budget = 128.7
+SELECTED → BILLBOARD 2604 | Cost = 59.5611
+Remaining Budget = 69.1385
+SELECTED → BILLBOARD 2633 | Cost = 45.5948
+Remaining Budget = 23.5438
+SELECTED → BILLBOARD 2588 | Cost = 1.99885
+Remaining Budget = 21.5449
+SELECTED → BILLBOARD 15606 | Cost = 17.8588
+Remaining Budget = 3.68611
+SELECTED → BILLBOARD 15527 | Cost = 0.625553
+Remaining Budget = 3.06056
+SELECTED → BILLBOARD 17188 | Cost = 1.06809
+Remaining Budget = 1.99246
+SELECTED → BILLBOARD 9356 | Cost = 1.76362
+Remaining Budget = 0.228847
+SELECTED → BILLBOARD 20576 | Cost = 0.0759758
+Remaining Budget = 0.152871
+SELECTED → BILLBOARD 20935 | Cost = 0.0596936
+Remaining Budget = 0.0931778
+SELECTED → BILLBOARD 21294 | Cost = 0.0834008
+Remaining Budget = 0.00977702
+
+===== FINAL SUMMARY (Two-Phase Init) =====
+Number of Billboards allocated: 12
+Number of Seed nodes allocated: 4
+Influence from Billboards: 7.22774
+Influence from Seeds: 100.694
+Billboard cost: 184.991
+Seed cost: 1815
+Total Influence = 107.922
+
+Total execution time: 3340.89 seconds
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard data:
+  Total billboard slots: 21719
+  Billboard ID = CSV row number (starting from 2)
+Loaded user–billboard influence for 1580 users (Billboard ID = CSV row number)
+
+===== TWO-PHASE GREEDY INITIALIZATION =====
+[Best BB] ID = 2589, Φ({b},∅) = 0.999952, Ratio = 0.534214
+[Best SN] ID = 1872, Φ(∅,{s}) = 10.686, Ratio = 0.274755
+Best Billboard singleton: ID = 2589, Φ = 0.999952, Cost = 1.87182
+Best Seed singleton: ID = 1872, Φ = 10.686, Cost = 38.8928
+SELECTED → BOTH | BILLBOARD = 2589 , SEED = 1872
+Remaining Budget after initialization = 1959.24
+Average Seed Cost  = 80
+Average Billboard Cost  = 6.16615
+Step-1 Combined PQ size = 8456
+SELECTED → SEED 63579 | Cost = 894.535
+Remaining Budget = 1064.7
+SELECTED → BILLBOARD 2767 | Cost = 54.4296
+Remaining Budget = 1010.27
+SELECTED → SEED 44945 | Cost = 207.428
+Remaining Budget = 802.842
+SELECTED → SEED 8318 | Cost = 674.142
+Remaining Budget = 128.7
+SELECTED → BILLBOARD 2604 | Cost = 59.5611
+Remaining Budget = 69.1385
+SELECTED → BILLBOARD 2633 | Cost = 45.5948
+Remaining Budget = 23.5438
+SELECTED → BILLBOARD 2588 | Cost = 1.99885
+Remaining Budget = 21.5449
+SELECTED → BILLBOARD 15606 | Cost = 17.8588
+Remaining Budget = 3.68611
+SELECTED → BILLBOARD 15527 | Cost = 0.625553
+Remaining Budget = 3.06056
+SELECTED → BILLBOARD 17188 | Cost = 1.06809
+Remaining Budget = 1.99246
+SELECTED → BILLBOARD 9356 | Cost = 1.76362
+Remaining Budget = 0.228847
+SELECTED → BILLBOARD 20576 | Cost = 0.0759758
+Remaining Budget = 0.152871
+SELECTED → BILLBOARD 20935 | Cost = 0.0596936
+Remaining Budget = 0.0931778
+SELECTED → BILLBOARD 21294 | Cost = 0.0834008
+Remaining Budget = 0.00977702
+
+===== FINAL SUMMARY (Two-Phase Init) =====
+Number of Billboards allocated: 12
+Number of Seed nodes allocated: 4
+Influence from Billboards: 7.22774
+Influence from Seeds: 100.694
+Billboard cost: 184.991
+Seed cost: 1815
+Total Influence = 107.922
+
+Total execution time: 3368.98 seconds

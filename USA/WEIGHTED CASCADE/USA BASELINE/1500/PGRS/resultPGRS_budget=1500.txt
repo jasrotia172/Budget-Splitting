@@ -1,0 +1,15 @@
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard data
+Total billboard slots: 21719
+Billboard ID = B_index column
+Loaded user–billboard influence for 1580 users (Billboard ID = B_index)
+Budget allocated to BB : 27.3048
+Budget allocated to SN : 1472.09
+No. of Seed nodes : 57
+No. of Billboard slots allocated : 150
+Influence due to Billboards : 21.7017
+Influence due to Seed Nodes : 506.755
+Total Influence : 528.457
+
+Total execution time: 5.30474 seconds

@@ -1,0 +1,17 @@
+Loaded social network (IC with dataset probabilities)
+|V| = 5000, |E| = 100000, Σdeg = 100000
+Loaded billboard data
+Total billboard slots: 21567
+Billboard ID = B_index column
+Loaded user–billboard influence for 4997 users (Billboard ID = B_index)
+
+===== HDH ALLOCATION START =====
+Initial Budget = 15000
+3683 | Influence = 3827.91 | Cost = 41
+13306 | Influence = 3.01339 | Cost = 3.14329
+→ Allocated SEED 3683
+Remaining Budget = 14959
+2099 | Influence = 3790.48 | Cost = 41
+13514 | Influence = 14.5208 | Cost = 21.426
+→ Allocated SEED 2099
+Remaining Budget = 14918

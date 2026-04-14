@@ -1,0 +1,260 @@
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard data:
+  Total billboard slots: 21719
+  Billboard ID = B_index column
+Loaded user–billboard influence for 1580 users (Billboard ID = B_index)
+
+===== TOP-K (INFLUENCE-ONLY, SORTED) START =====
+Initial Budget = 500
+
+--- STEP 2 ---
+Top Billboard Candidate: 2767 | Influence = 1.9999 | Cost = 2.6998
+Top Seed Candidate: 540 | Influence = 192.94 | Cost = 427.821
+→ Allocated BILLBOARD 2767
+Remaining Budget = 497.3
+
+--- STEP 4 ---
+Top Billboard Candidate: 2678 | Influence = 0.999952 | Cost = 1.0776
+Top Seed Candidate: 14571 | Influence = 131.345 | Cost = 586.634
+→ Allocated BILLBOARD 2678
+Remaining Budget = 496.223
+
+--- STEP 6 ---
+Top Billboard Candidate: 2993 | Influence = 0.999952 | Cost = 1.0594
+Top Seed Candidate: 63853 | Influence = 95.246 | Cost = 501.393
+→ Allocated BILLBOARD 2993
+Remaining Budget = 495.163
+
+--- STEP 8 ---
+Top Billboard Candidate: 2662 | Influence = 0.999952 | Cost = 1.36175
+Top Seed Candidate: 8524 | Influence = 93.105 | Cost = 110.196
+→ Allocated SEED 8524
+Remaining Budget = 384.967
+
+--- STEP 10 ---
+Top Billboard Candidate: 2986 | Influence = 0.999952 | Cost = 1.11166
+Top Seed Candidate: 3859 | Influence = 82.864 | Cost = 76.4892
+→ Allocated SEED 3859
+Remaining Budget = 308.478
+
+--- STEP 12 ---
+Top Billboard Candidate: 2978 | Influence = 0.999952 | Cost = 1.46541
+Top Seed Candidate: 5009 | Influence = 82.303 | Cost = 82.6473
+→ Allocated SEED 5009
+Remaining Budget = 225.83
+
+--- STEP 14 ---
+Top Billboard Candidate: 2977 | Influence = 0.999952 | Cost = 1.13783
+Top Seed Candidate: 35645 | Influence = 66.821 | Cost = 97.2321
+→ Allocated BILLBOARD 2977
+Remaining Budget = 224.692
+
+--- STEP 16 ---
+Top Billboard Candidate: 2971 | Influence = 0.999952 | Cost = 1.25461
+Top Seed Candidate: 483 | Influence = 62.215 | Cost = 59.6357
+→ Allocated SEED 483
+Remaining Budget = 165.057
+
+--- STEP 18 ---
+Top Billboard Candidate: 2674 | Influence = 0.999952 | Cost = 1.26509
+Top Seed Candidate: 178 | Influence = 58.588 | Cost = 108.9
+→ Allocated BILLBOARD 2674
+Remaining Budget = 163.792
+
+--- STEP 20 ---
+Top Billboard Candidate: 2644 | Influence = 0.999952 | Cost = 1.3047
+Top Seed Candidate: 47923 | Influence = 57.492 | Cost = 63.525
+→ Allocated SEED 47923
+Remaining Budget = 100.267
+
+--- STEP 22 ---
+Top Billboard Candidate: 2679 | Influence = 0.999952 | Cost = 1.20174
+Top Seed Candidate: 63579 | Influence = 54.57 | Cost = 22.3634
+→ Allocated SEED 63579
+Remaining Budget = 77.9034
+
+--- STEP 24 ---
+Top Billboard Candidate: 2943 | Influence = 0.999952 | Cost = 1.13578
+Top Seed Candidate: 35734 | Influence = 51.486 | Cost = 170.156
+→ Allocated BILLBOARD 2943
+Remaining Budget = 76.7676
+
+--- STEP 26 ---
+Top Billboard Candidate: 2698 | Influence = 0.999952 | Cost = 1.33232
+Top Seed Candidate: 854 | Influence = 49.728 | Cost = 105.983
+→ Allocated BILLBOARD 2698
+Remaining Budget = 75.4353
+
+--- STEP 28 ---
+Top Billboard Candidate: 2700 | Influence = 0.999952 | Cost = 1.45797
+Top Seed Candidate: 5975 | Influence = 48.75 | Cost = 118.623
+→ Allocated BILLBOARD 2700
+Remaining Budget = 73.9773
+
+--- STEP 30 ---
+Top Billboard Candidate: 2705 | Influence = 0.999952 | Cost = 1.17949
+Top Seed Candidate: 21531 | Influence = 45.128 | Cost = 37.5964
+→ Allocated SEED 21531
+Remaining Budget = 36.3809
+
+--- STEP 32 ---
+Top Billboard Candidate: 2933 | Influence = 0.999952 | Cost = 1.40498
+Top Seed Candidate: 49603 | Influence = 45.084 | Cost = 40.8375
+→ Allocated BILLBOARD 2933
+Remaining Budget = 34.9759
+
+--- STEP 34 ---
+Top Billboard Candidate: 2708 | Influence = 0.999952 | Cost = 1.36414
+Top Seed Candidate: 9888 | Influence = 43.241 | Cost = 51.533
+→ Allocated BILLBOARD 2708
+Remaining Budget = 33.6118
+
+--- STEP 36 ---
+Top Billboard Candidate: 2645 | Influence = 0.999952 | Cost = 1.36153
+Top Seed Candidate: 89812 | Influence = 42.596 | Cost = 220.069
+→ Allocated BILLBOARD 2645
+Remaining Budget = 32.2502
+
+--- STEP 38 ---
+Top Billboard Candidate: 2829 | Influence = 0.999952 | Cost = 1.32308
+Top Seed Candidate: 10572 | Influence = 41.508 | Cost = 64.1732
+→ Allocated BILLBOARD 2829
+Remaining Budget = 30.9271
+
+--- STEP 40 ---
+Top Billboard Candidate: 2635 | Influence = 0.999952 | Cost = 1.14153
+Top Seed Candidate: 21665 | Influence = 38.788 | Cost = 37.2723
+→ Allocated BILLBOARD 2635
+Remaining Budget = 29.7856
+
+--- STEP 42 ---
+Top Billboard Candidate: 2633 | Influence = 0.999952 | Cost = 1.33892
+Top Seed Candidate: 80907 | Influence = 37.254 | Cost = 299.475
+→ Allocated BILLBOARD 2633
+Remaining Budget = 28.4467
+
+--- STEP 44 ---
+Top Billboard Candidate: 2632 | Influence = 0.999952 | Cost = 1.40215
+Top Seed Candidate: 535 | Influence = 37.249 | Cost = 55.4223
+→ Allocated BILLBOARD 2632
+Remaining Budget = 27.0445
+
+--- STEP 46 ---
+Top Billboard Candidate: 2626 | Influence = 0.999952 | Cost = 1.28862
+Top Seed Candidate: 11802 | Influence = 36.946 | Cost = 45.375
+→ Allocated BILLBOARD 2626
+Remaining Budget = 25.7559
+
+--- STEP 48 ---
+Top Billboard Candidate: 2624 | Influence = 0.999952 | Cost = 1.13895
+Top Seed Candidate: 44945 | Influence = 36.184 | Cost = 5.18571
+→ Allocated SEED 44945
+Remaining Budget = 20.5702
+
+--- STEP 50 ---
+Top Billboard Candidate: 2617 | Influence = 0.999952 | Cost = 1.3886
+Top Seed Candidate: 61020 | Influence = 34.297 | Cost = 106.631
+→ Allocated BILLBOARD 2617
+Remaining Budget = 19.1816
+
+--- STEP 52 ---
+Top Billboard Candidate: 2615 | Influence = 0.999952 | Cost = 1.27845
+Top Seed Candidate: 31299 | Influence = 34.059 | Cost = 29.4937
+→ Allocated BILLBOARD 2615
+Remaining Budget = 17.9032
+
+--- STEP 54 ---
+Top Billboard Candidate: 2609 | Influence = 0.999952 | Cost = 1.31994
+Top Seed Candidate: 34550 | Influence = 33.544 | Cost = 42.7821
+→ Allocated BILLBOARD 2609
+Remaining Budget = 16.5832
+
+--- STEP 56 ---
+Top Billboard Candidate: 2605 | Influence = 0.999952 | Cost = 1.3149
+Top Seed Candidate: 32740 | Influence = 31.62 | Cost = 61.5803
+→ Allocated BILLBOARD 2605
+Remaining Budget = 15.2683
+
+--- STEP 58 ---
+Top Billboard Candidate: 2604 | Influence = 0.999952 | Cost = 1.27973
+Top Seed Candidate: 4448 | Influence = 31.346 | Cost = 48.616
+→ Allocated BILLBOARD 2604
+Remaining Budget = 13.9886
+
+--- STEP 60 ---
+Top Billboard Candidate: 2601 | Influence = 0.999952 | Cost = 1.11771
+Top Seed Candidate: 61291 | Influence = 31.144 | Cost = 77.7857
+→ Allocated BILLBOARD 2601
+Remaining Budget = 12.8709
+
+--- STEP 62 ---
+Top Billboard Candidate: 2600 | Influence = 0.999952 | Cost = 1.19175
+Top Seed Candidate: 62133 | Influence = 29.311 | Cost = 64.8214
+→ Allocated BILLBOARD 2600
+Remaining Budget = 11.6791
+
+--- STEP 64 ---
+Top Billboard Candidate: 2589 | Influence = 0.999952 | Cost = 1.05594
+Top Seed Candidate: 124795 | Influence = 29.217 | Cost = 200.946
+→ Allocated BILLBOARD 2589
+Remaining Budget = 10.6232
+
+--- STEP 66 ---
+Top Billboard Candidate: 2588 | Influence = 0.999952 | Cost = 1.104
+Top Seed Candidate: 31900 | Influence = 29.092 | Cost = 176.314
+→ Allocated BILLBOARD 2588
+Remaining Budget = 9.51919
+
+--- STEP 68 ---
+Top Billboard Candidate: 2884 | Influence = 0.999952 | Cost = 1.20203
+Top Seed Candidate: 6158 | Influence = 28.51 | Cost = 105.011
+→ Allocated BILLBOARD 2884
+Remaining Budget = 8.31716
+
+--- STEP 70 ---
+Top Billboard Candidate: 2738 | Influence = 0.999952 | Cost = 1.29742
+Top Seed Candidate: 25085 | Influence = 28.157 | Cost = 34.3553
+→ Allocated BILLBOARD 2738
+Remaining Budget = 7.01974
+
+--- STEP 72 ---
+Top Billboard Candidate: 2901 | Influence = 0.999952 | Cost = 1.30229
+Top Seed Candidate: 114116 | Influence = 27.852 | Cost = 183.769
+→ Allocated BILLBOARD 2901
+Remaining Budget = 5.71746
+
+--- STEP 74 ---
+Top Billboard Candidate: 2899 | Influence = 0.999952 | Cost = 1.45164
+Top Seed Candidate: 43357 | Influence = 27.626 | Cost = 31.1143
+→ Allocated BILLBOARD 2899
+Remaining Budget = 4.26582
+
+--- STEP 76 ---
+Top Billboard Candidate: 2748 | Influence = 0.999952 | Cost = 1.21511
+Top Seed Candidate: 43311 | Influence = 27.339 | Cost = 9.72321
+→ Allocated BILLBOARD 2748
+Remaining Budget = 3.05071
+
+--- STEP 78 ---
+Top Billboard Candidate: 2891 | Influence = 0.999952 | Cost = 1.31383
+Top Seed Candidate: 7570 | Influence = 27.295 | Cost = 81.9991
+→ Allocated BILLBOARD 2891
+Remaining Budget = 1.73689
+
+--- STEP 80 ---
+Top Billboard Candidate: 2889 | Influence = 0.999952 | Cost = 1.19485
+Top Seed Candidate: 50553 | Influence = 26.973 | Cost = 27.225
+→ Allocated BILLBOARD 2889
+Remaining Budget = 0.542033
+
+===== FINAL SUMMARY (Top-K) =====
+Number of Billboards allocated: 32
+Number of Seed nodes allocated: 8
+Influence from Billboards: 31.9985
+Influence from Seeds: 336.99
+Billboard cost: 41.8189
+Seed cost: 457.639
+Total Influence = 368.989
+
+Total execution time: 38.5281 seconds

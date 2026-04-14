@@ -1,0 +1,16 @@
+Loaded social network (IC with dataset probabilities)
+|V| = 15556, |E| = 95993, Σdeg = 95993
+Loaded billboard slots: 21719
+Billboard ID = CSV row number (starting from 2)
+Loaded user–billboard influence (CSV row number IDs)
+
+===== FINAL SUMMARY (Two-Phase Init) =====
+Number of Billboards allocated: 21
+Number of Seed nodes allocated: 16
+Influence from Billboards: 0.868891
+Influence from Seeds: 20.848
+Billboard cost: 366.471
+Seed cost: 1633.5
+Total Influence = 21.7169
+
+Total execution time: 29.854 seconds
